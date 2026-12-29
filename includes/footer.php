@@ -34,13 +34,14 @@
                 </ul>
             </div>
             <div class="footer-col">
-                <h3><?= __('about') ?></h3>
+                <h3><?= __('about') ?> &amp; Policies</h3>
                 <ul>
-                    <li><a href="?page=about"><?= __('about') ?></a></li>
-                    <li><a href="?page=contact"><?= __('contact') ?></a></li>
-                    <li><a href="?page=privacy"><?= __('privacy') ?></a></li>
-                    <li><a href="?page=terms"><?= __('terms') ?></a></li>
-                    <li><a href="?page=disclaimer"><?= __('disclaimer') ?></a></li>
+                    <li><a href="?page=about" title="About Us"><?= __('about') ?> (About)</a></li>
+                    <li><a href="?page=contact" title="Contact Us"><?= __('contact') ?> (Contact)</a></li>
+                    <li><a href="?page=privacy" title="Privacy Policy"><?= __('privacy') ?> (Privacy Policy)</a></li>
+                    <li><a href="?page=terms" title="Terms of Service"><?= __('terms') ?> (Terms)</a></li>
+                    <li><a href="?page=disclaimer" title="Disclaimer"><?= __('disclaimer') ?> (Disclaimer)</a></li>
+                    <li><a href="mailto:<?= SITE_EMAIL ?>" title="Email Us">📧 <?= SITE_EMAIL ?></a></li>
                 </ul>
             </div>
         </div>
@@ -65,6 +66,6 @@
     </div>
 </div>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

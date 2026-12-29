@@ -117,6 +117,9 @@ if ($currentPage === 'article' && !empty($_GET['slug'])) {
 
     <link rel="canonical" href="<?= htmlspecialchars($ogUrl) ?>">
     <link rel="icon" href="assets/images/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap">
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/responsive.css">
     <link rel="stylesheet" href="assets/css/animations.css">
@@ -192,7 +195,7 @@ if ($currentPage === 'article' && !empty($_GET['slug'])) {
     <div class="container">
         <div class="header-inner">
             <a href="index.php" class="logo">
-                <img src="assets/images/logo.png" alt="<?= SITE_NAME ?> Logo">
+                <img src="assets/images/logo.png" alt="<?= SITE_NAME ?> Logo" width="55" height="55" decoding="async">
                 <div class="logo-text">
                     <h1><?= getSiteName() ?></h1>
                     <span class="tagline"><?= getSiteTagline() ?></span>

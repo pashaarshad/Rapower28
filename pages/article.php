@@ -55,7 +55,7 @@ $related = array_slice($related, 0, 3);
                 </div>
 
                 <div class="article-featured-img">
-                    <img src="<?= getImagePath($article['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($article)) ?>" itemprop="image" loading="eager">
+                    <img src="<?= getImagePath($article['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($article)) ?>" itemprop="image" width="800" height="450" loading="eager" fetchpriority="high" decoding="async">
                 </div>
 
                 <div class="article-body" itemprop="articleBody">
@@ -79,7 +79,7 @@ $related = array_slice($related, 0, 3);
                         <?php foreach ($related as $rel): ?>
                         <a href="<?= getArticleUrl($rel) ?>" class="news-card hover-lift">
                             <div class="news-card-image">
-                                <img src="<?= getImagePath($rel['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($rel)) ?>" loading="lazy">
+                                <img src="<?= getImagePath($rel['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($rel)) ?>" width="400" height="250" loading="lazy" decoding="async">
                             </div>
                             <div class="news-card-body">
                                 <h3><?= htmlspecialchars(getArticleTitle($rel)) ?></h3>

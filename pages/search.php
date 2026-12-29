@@ -26,7 +26,7 @@ $pageTitle = __('search') . ($q ? ': ' . $q : '');
         <div class="news-grid">
             <?php foreach ($results as $art): ?>
             <a href="<?= getArticleUrl($art) ?>" class="news-card hover-lift">
-                <div class="news-card-image"><img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" loading="lazy"></div>
+                <div class="news-card-image"><img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" width="400" height="250" loading="lazy" decoding="async"></div>
                 <div class="news-card-body">
                     <h3><?= htmlspecialchars(getArticleTitle($art)) ?></h3>
                     <div class="card-meta"><span>📅 <?= formatDate($art['date']) ?></span><span>👁 <?= number_format($art['views']) ?></span></div>

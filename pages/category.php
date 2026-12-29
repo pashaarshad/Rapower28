@@ -39,7 +39,7 @@ $totalPages = ceil($totalArticles / $limit);
                         <?php foreach ($catArticles as $j => $art): ?>
                         <a href="<?= getArticleUrl($art) ?>" class="news-card hover-lift animate-fadeInUp delay-<?= ($j % 4) + 1 ?>">
                             <div class="news-card-image">
-                                <img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" loading="lazy">
+                                <img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" width="400" height="250" loading="lazy" decoding="async">
                             </div>
                             <div class="news-card-body">
                                 <?php $artCat = array_values(array_filter($CATEGORIES, fn($c) => $c['slug'] === $art['category'])); ?>

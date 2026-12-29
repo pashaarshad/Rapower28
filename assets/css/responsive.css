@@ -8,30 +8,40 @@
   .footer-grid { grid-template-columns: repeat(2,1fr); }
 }
 @media (max-width: 768px) {
+  body { font-size: 16px; }
   .top-bar-left .date-display { display: none; }
+  .top-bar a { min-height: 44px; display: inline-flex; align-items: center; padding: 0.25rem 0.4rem; font-size: 0.9rem; }
+  .social-links a { width: 44px; height: 44px; font-size: 1.05rem; }
   .search-bar { width: 200px; }
-  .menu-toggle { display: block; }
+  .search-bar button { width: 44px; height: 44px; }
+  .menu-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 48px; }
   .category-nav .container { padding: 0 0.5rem; }
-  .cat-link { padding: 0.6rem 0.7rem; font-size: 0.75rem; }
+  .cat-link { padding: 0.75rem 0.9rem; font-size: 0.95rem; min-height: 48px; }
   .news-grid { grid-template-columns: repeat(2,1fr); gap: 1rem; }
-  .hero-main { min-height: 260px; }
-  .hero-overlay h2 { font-size: 1.2rem; }
+  .news-card h3 { font-size: 1rem; }
+  .hero-main { min-height: 240px; }
+  .hero-overlay h2 { font-size: 1.25rem; }
   .hero-sidebar { grid-template-columns: 1fr 1fr; }
   h1 { font-size: 1.5rem; }
   .article-header h1 { font-size: 1.5rem; }
+  .article-body { font-size: 1rem; line-height: 1.8; }
   .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+  .footer-col ul li a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; }
+  .pagination a, .pagination span { min-width: 48px; min-height: 48px; font-size: 1rem; }
+  .cookie-btn { min-height: 48px; padding: 0.6rem 1.1rem; font-size: 0.95rem; }
 }
 @media (max-width: 480px) {
-  .search-bar { width: 140px; }
-  .logo img { height: 40px; }
-  .logo-text h1 { font-size: 1.1rem; }
+  .search-bar { width: 150px; }
+  .logo img { height: 40px; width: 40px; }
+  .logo-text h1 { font-size: 1.15rem; }
   .news-grid { grid-template-columns: 1fr; }
   .hero-sidebar { grid-template-columns: 1fr; }
-  .hero-main { min-height: 220px; }
-  .hero-overlay h2 { font-size: 1rem; }
+  .hero-main { min-height: 210px; }
+  .hero-overlay h2 { font-size: 1.1rem; }
   .header-inner { flex-wrap: wrap; }
   .lang-switcher { order: 3; }
   .share-bar { flex-wrap: wrap; }
-  .section-header h2 { font-size: 1rem; }
+  .share-btn { min-height: 44px; display: inline-flex; align-items: center; }
+  .section-header h2 { font-size: 1.1rem; }
   .category-nav { top: 56px; }
 }

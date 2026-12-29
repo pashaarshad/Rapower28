@@ -13,7 +13,7 @@ $pageTitle = __('home');
             <?php if (!empty($featured)): ?>
             <!-- Main Hero -->
             <a href="<?= getArticleUrl($featured[0]) ?>" class="hero-main animate-fadeInUp">
-                <img src="<?= getImagePath($featured[0]['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($featured[0])) ?>" loading="eager">
+                <img src="<?= getImagePath($featured[0]['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($featured[0])) ?>" width="800" height="500" loading="eager" fetchpriority="high" decoding="async">
                 <div class="hero-overlay">
                     <?php
                     $heroCat = array_values(array_filter($CATEGORIES, fn($c) => $c['slug'] === $featured[0]['category']));
@@ -33,7 +33,7 @@ $pageTitle = __('home');
             <div class="hero-sidebar">
                 <?php foreach (array_slice($featured, 1, 2) as $i => $art): ?>
                 <a href="<?= getArticleUrl($art) ?>" class="hero-sub animate-fadeInUp delay-<?= $i+1 ?>">
-                    <img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" loading="eager">
+                    <img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" width="480" height="300" loading="eager" decoding="async">
                     <div class="hero-overlay">
                         <?php
                         $subCat = array_values(array_filter($CATEGORIES, fn($c) => $c['slug'] === $art['category']));
@@ -73,7 +73,7 @@ $pageTitle = __('home');
                     <?php foreach ($catArticles as $j => $art): ?>
                     <a href="<?= getArticleUrl($art) ?>" class="news-card hover-lift animate-fadeInUp delay-<?= $j+1 ?>">
                         <div class="news-card-image">
-                            <img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" loading="lazy">
+                            <img src="<?= getImagePath($art['image']) ?>" alt="<?= htmlspecialchars(getArticleTitle($art)) ?>" width="400" height="250" loading="lazy" decoding="async">
                         </div>
                         <div class="news-card-body">
                             <span class="cat-badge" style="background:<?= $cat['color'] ?>"><?= getCatName($cat) ?></span>
