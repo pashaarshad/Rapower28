@@ -474,3 +474,87 @@ button:hover, .btn:hover, input[type="submit"]:hover { background-color: red !im
 .mt-2 { margin-top: 1rem; }
 .mb-2 { margin-bottom: 1rem; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
+
+/* ── Legal / Policy Pages ── */
+.legal-content h3 {
+  font-size: 1.15rem;
+  color: var(--color-primary);
+  margin: 1.5rem 0 0.65rem;
+  font-weight: 700;
+}
+.legal-content p, .legal-content li {
+  line-height: 1.85;
+  color: var(--color-text-secondary);
+  margin-bottom: 0.75rem;
+}
+.legal-content ul {
+  padding-left: 1.4rem;
+  margin-bottom: 1rem;
+  list-style: disc;
+}
+.legal-content a {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+.legal-updated {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: 1.25rem;
+}
+
+/* ── Cookie Consent Banner ── */
+.cookie-consent-banner {
+  position: fixed;
+  bottom: 1rem;
+  left: 1rem;
+  right: 1rem;
+  z-index: 9999;
+  background: #0F172A;
+  color: #F8FAFC;
+  border-radius: 10px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1rem 1.25rem;
+}
+.cookie-consent-banner[hidden] { display: none; }
+.cookie-consent-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.cookie-consent-text {
+  flex: 1 1 320px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+.cookie-consent-text a {
+  color: #38BDF8;
+  text-decoration: underline;
+}
+.cookie-consent-actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+.cookie-btn {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+.cookie-btn-primary {
+  background: #1B6B93;
+  color: #FFFFFF;
+}
+.cookie-btn-secondary {
+  background: rgba(255, 255, 255, 0.12);
+  color: #F8FAFC;
+}

@@ -62,4 +62,22 @@ document.addEventListener('DOMContentLoaded', () => {
         searchInput.addEventListener('focus', () => searchInput.parentElement.style.width = '320px');
         searchInput.addEventListener('blur', () => searchInput.parentElement.style.width = '');
     }
+
+    // GDPR / Cookie Consent Banner
+    const cookieBanner = document.getElementById('cookieConsentBanner');
+    const cookieAcceptBtn = document.getElementById('cookieAcceptBtn');
+    const cookieEssentialBtn = document.getElementById('cookieEssentialBtn');
+    if (cookieBanner) {
+        let consent = null;
+        try { consent = localStorage.getItem('rp28_cookie_consent'); } catch (e) {}
+        if (!consent) {
+            cookieBanner.hidden = false;
+        }
+        const saveConsent = (value) => {
+            try { localStorage.setItem('rp28_cookie_consent', value); } catch (e) {}
+            cookieBanner.hidden = true;
+        };
+        if (cookieAcceptBtn) cookieAcceptBtn.addEventListener('click', () => saveConsent('all'));
+        if (cookieEssentialBtn) cookieEssentialBtn.addEventListener('click', () => saveConsent('essential'));
+    }
 });

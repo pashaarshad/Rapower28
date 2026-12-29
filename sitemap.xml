@@ -1,64 +1,3176 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://rapower28.com/</loc>
-
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://rapower28.com/?page=category&amp;slug=politics</loc>
-    <changefreq>hourly</changefreq><priority>0.9</priority>
+    <loc>https://rapower28.com/?page=category&amp;slug=district</loc>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=category&amp;slug=sports</loc>
-    <changefreq>hourly</changefreq><priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://rapower28.com/?page=category&amp;slug=district</loc>
-    <changefreq>hourly</changefreq><priority>0.9</priority>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=category&amp;slug=crime</loc>
-    <changefreq>daily</changefreq><priority>0.8</priority>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=category&amp;slug=health-environment</loc>
-    <changefreq>daily</changefreq><priority>0.8</priority>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=category&amp;slug=country</loc>
-    <changefreq>hourly</changefreq><priority>0.9</priority>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=category&amp;slug=politics</loc>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=category&amp;slug=state</loc>
-    <changefreq>hourly</changefreq><priority>0.9</priority>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=category&amp;slug=literature</loc>
-    <changefreq>daily</changefreq><priority>0.7</priority>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=category&amp;slug=astrology</loc>
-    <changefreq>daily</changefreq><priority>0.7</priority>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=category&amp;slug=epaper</loc>
+    <changefreq>hourly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=about</loc>
-    <changefreq>monthly</changefreq><priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://rapower28.com/?page=contact</loc>
-    <changefreq>monthly</changefreq><priority>0.5</priority>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
-  <!-- Article URLs will be dynamically added in Phase 2 -->
   <url>
-    <loc>https://rapower28.com/?page=article&amp;slug=karnataka-budget-2026-highlights</loc>
+    <loc>https://rapower28.com/?page=privacy</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=terms</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=disclaimer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1798553384</loc>
+    <lastmod>2026-12-29T14:06:00+00:00</lastmod>
     <news:news>
-      <news:publication><news:name>Ra. Power 28</news:name><news:language>kn</news:language></news:publication>
-      <news:publication_date>2026-03-28</news:publication_date>
-      <news:title>Karnataka Budget 2026 Highlights</news:title>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T14:06:00+00:00</news:publication_date>
+      <news:title>ಗುಂಡಾಲ್ ಡ್ಯಾಮ್ ನಿಂದ ಪ್ರಭಾವಿಗಳ ಜಮೀನುಗಳಿಗೆ ಹಣ ಪಡೆದು ಅಕ್ರಮವಾಗಿ ನೀರು : ರೈತ ಮುಖಂಡ ದಶರಥ್ ಗಂಭೀರ ಆರೋಪ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-2027--1798446134</loc>
+    <lastmod>2026-12-28T08:19:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:19:00+00:00</news:publication_date>
+      <news:title>ನಿಂಪು ವಾರ್ತೆ ಪತ್ರಿಕೆ 2027ರ ನೂತನ ಕ್ಯಾಲೆಂಡರ್ ಬಿಡುಗಡೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-27--1797950004</loc>
+    <lastmod>2026-12-22T14:29:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T14:29:00+00:00</news:publication_date>
+      <news:title>ದೊಡ್ಡಿಂದುವಾಡಿಯಲ್ಲಿ ಡಿಸೆಂಬರ್ 27ರಂದು ಕೋರೆಗಾಂವ್ ಸ್ವಾಭಿಮಾನೋತ್ಸವ ಕಾರ್ಯಕ್ರಮ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1797778209</loc>
+    <lastmod>2026-12-20T14:47:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T14:47:00+00:00</news:publication_date>
+      <news:title>ತಂದೆಯ ಆಶಯದಂತೆ ಎಚ್ ಕೆ ಟ್ರಸ್ಟ್ ವತಿಯಿಂದ ಬಡ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಗುಣಮಟ್ಟದ ಶಿಕ್ಷಣ ಹೆಚ್‌ ಕೆ ಮಹಾನಂದ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1797692694</loc>
+    <lastmod>2026-12-19T15:02:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T15:02:00+00:00</news:publication_date>
+      <news:title>ಹನೂರಿನಲ್ಲಿ ಹೊನ್ನೂರ್ ಪ್ರಕಾಶ್ ನೇತೃತ್ವದ ರೈತ ಸಂಘದಿಂದ ದಲಿತ ಉದ್ಯಮದಾರನಿಗೆ ತೊಂದರೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1797475784</loc>
+    <lastmod>2026-12-17T02:46:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T02:46:00+00:00</news:publication_date>
+      <news:title>ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಗೆಲುವಿಗೆ ಶ್ರಮಿಸಿದ್ದ ಓಲೆ ಮಹದೇವ ಅವರನ್ನು ಕಾಂಗ್ರೆಸ್ ಮರೆಯಿತೇ...?</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=2028--1797089197</loc>
+    <lastmod>2026-12-12T15:22:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12T15:22:00+00:00</news:publication_date>
+      <news:title>2028ರ ಚುನಾವಣೆಗೆ ಕೊಳ್ಳೇಗಾಲ ಕ್ಷೇತ್ರದಲ್ಲಿ ಮೈತ್ರಿ ಪಕ್ಷದಿಂದ ಜೆಡಿಎಸ್ ಅಭ್ಯರ್ಥಿಯಾಗಿ ಬಿ ಪುಟ್ಟಸ್ವಾಮಿ ಕಣದಲ್ಲಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1795616330</loc>
+    <lastmod>2026-11-25T14:13:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-25T14:13:00+00:00</news:publication_date>
+      <news:title>ಪರಿಶಿಷ್ಟ ಜಾತಿ ಮೀಸಲು ಕ್ಷೇತ್ರದಿಂದ ಹಿಂದುಳಿದ ವರ್ಗ ಎ ಮಹಿಳೆಗೆ ಬದಲಾವಣೆಗೊಂಡ ಮಧುನಹಳ್ಳಿ ಜಿಲ್ಲಾ ಪಂಚಾಯತಿ ಕ್ಷೇತ್ರ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-13--1794406260</loc>
+    <lastmod>2026-11-11T14:08:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-11T14:08:00+00:00</news:publication_date>
+      <news:title>ಸರ್ಕಾರದ ಧೋರಣೆ ಖಂಡಿಸಿ ನವಂಬರ್ 13ರಂದು ಜೆಡಿಎಸ್ ಪ್ರತಿಭಟನೆ :ಎನ್ ಸುರೇಶ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-13--1794405974</loc>
+    <lastmod>2026-11-11T14:04:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-11T14:04:00+00:00</news:publication_date>
+      <news:title>ಸರ್ಕಾರದ ಧೋರಣೆ ಖಂಡಿಸಿ ನವಂಬರ್ 13ರಂದು ಜೆಡಿಎಸ್ ವತಿಯಿಂದ ಪ್ರತಿಭಟನೆ :ಎನ್ ಸುರೇಶ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1794132041</loc>
+    <lastmod>2026-11-08T09:58:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-08T09:58:00+00:00</news:publication_date>
+      <news:title>ಜಿಲ್ಲಾ ಪಂಚಾಯಿತಿ ತಾಲೂಕು ಪಂಚಾಯಿತಿ ಚುನಾವಣೆಯಲ್ಲಿ ಸ್ಪರ್ಧಿಸುವ ಅಭ್ಯರ್ಥಿಗಳಿಗೆ ಕೆ ಆರ್‌ಎಸ್ ಪಕ್ಷದಿಂದ ಬಿ ಫಾರಂ : ಶ್ರೀನಿವಾಸ್ ಶಾಸ್ತ್ರಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1794066422</loc>
+    <lastmod>2026-11-07T15:39:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-07T15:39:00+00:00</news:publication_date>
+      <news:title>ಬೌದ್ಧ ಸಮ್ಮೇಳನ ಯಶಸ್ಸಿನಿಂದ ಚಾಮರಾಜನಗರ ಜಿಲ್ಲೆಗೆ ಗೌರವ : ಶಾಸಕ ಎ ಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1793425036</loc>
+    <lastmod>2026-10-31T05:33:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-31T05:33:00+00:00</news:publication_date>
+      <news:title>ರಾಜ್ಯದಲ್ಲಿ ಮೈತ್ರಿ ಪಕ್ಷದತ್ತ ಜನರ ಒಲವು : ಬಿ. ಪುಟ್ಟಸ್ವಾಮಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1792922770</loc>
+    <lastmod>2026-10-25T10:04:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-25T10:04:00+00:00</news:publication_date>
+      <news:title>ಚಾಮರಾಜನಗರದಲ್ಲಿ ನಡೆಯುತ್ತಿರುವ ವಿಶ್ವ ಬೌದ್ಧ ಮಹಾ ಸಮ್ಮೇಳನದಲ್ಲಿ ಪಾಲ್ಗೊಂಡ ಮುಖ್ಯಮಂತ್ರಿ ಡಿಕೆ ಶಿವಕುಮಾರ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=s-i-r--1792238627</loc>
+    <lastmod>2026-10-17T11:56:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-17T11:56:00+00:00</news:publication_date>
+      <news:title>S I R ವಿರೋಧಿಸಿ ಪ್ರಗತಿಪರರಿಂದ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1792235487</loc>
+    <lastmod>2026-10-17T11:09:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-17T11:09:00+00:00</news:publication_date>
+      <news:title>ಎಸ್ಐಆರ್ ವಿರೋಧಿಸಿ ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಪ್ರಗತಿಪರದಿಂದ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1792168252</loc>
+    <lastmod>2026-10-16T16:29:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-16T16:29:00+00:00</news:publication_date>
+      <news:title>ಲಯನ್ ಸಂಸ್ಥೆ ಸ್ವರ್ಣ ಮಹೋತ್ಸವ ಕಾರ್ಯಕ್ರಮಕ್ಕೆ ಜಗದ್ಗುರು ಶ್ರೀ ಶಿವರಾತ್ರಿ ದೇಶಿ ಕೇಂದ್ರ ಸ್ವಾಮಿಗಳು ಆಗಮನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1792142712</loc>
+    <lastmod>2026-10-16T09:23:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-16T09:23:00+00:00</news:publication_date>
+      <news:title>ಬಿ. ಪುಟ್ಟಸ್ವಾಮಿಯವರು ನಾಯಕತ್ವ ಹಾಗೂ ವ್ಯಕ್ತಿತ್ವ ಬೆಂಬಲಿಸಿ ನಾಯಕ ಸಮುದಾಯದ ಮುಖಂಡರು ಜೆಡಿಎಸ್ ಸೇರ್ಪಡೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1792142575</loc>
+    <lastmod>2026-10-16T09:20:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-16T09:20:00+00:00</news:publication_date>
+      <news:title>ಪುಟ್ಟಸ್ವಾಮಿಯವರ ನಾಯಕತ್ವ ಮತ್ತು ವ್ಯಕ್ತಿತ್ವ ಬೆಂಬಲಿಸಿ ನಾಯಕ ಸಮುದಾಯದ ಯುವಕರು ಜೆಡಿಎಸ್ ಸೇರ್ಪಡೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1792133915</loc>
+    <lastmod>2026-10-16T06:56:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-16T06:56:00+00:00</news:publication_date>
+      <news:title>ಸಮಸ್ಯೆಗಳ ಸರಮಾಲೆಯಾಗಿರುವ ಬಂಡಳ್ಳಿ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1792129772</loc>
+    <lastmod>2026-10-16T05:47:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-16T05:47:00+00:00</news:publication_date>
+      <news:title>ಮುಂಬರುವ ಸ್ಥಳೀಯ ಸಂಸ್ಥೆ ಚುನಾವಣೆ ಗಳಿಗೆ ಸಿದ್ದರಾಗಲು ಜೆಡಿಎಸ್ ಕ್ಷೇತ್ರ ಅಧ್ಯಕ್ಷ ಪುಟ್ಟಸ್ವಾಮಿ ಕರೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+
+Warning: Undefined array key "title_en" in C:\Rapower28\includes\functions.php on line 19
+
+Warning: Undefined array key "title_en" in C:\Rapower28\includes\functions.php on line 19
+
+Warning: Undefined array key "title_en" in C:\Rapower28\includes\functions.php on line 19
+
+Warning: Undefined array key "title_en" in C:\Rapower28\includes\functions.php on line 19
+
+Warning: Undefined array key "title_en" in C:\Rapower28\includes\functions.php on line 19
+
+Warning: Undefined array key "title_en" in C:\Rapower28\includes\functions.php on line 19
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1791385640</loc>
+    <lastmod>2026-10-07T15:04:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-07T15:04:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಜಿಲ್ಲಾ ಮಟ್ಟದ ಸುಸಜ್ಜಿತ ಆಸ್ಪತ್ರೆ ಕಟ್ಟಡ ಕಾಮಗಾರಿ ಆರಂಭಕ್ಕೆ ಶಾಸಕ ಎ ಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ ಹಸಿರು ನಿಶಾನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1791298658</loc>
+    <lastmod>2026-10-06T14:54:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-10-06T14:54:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಕ್ಷೇತ್ರದ ಕೊಳ್ಳೇಗಾಲ ಮತ್ತು ಯಳಂದೂರು ತಾಲೂಕುಗಳಲ್ಲಿ ಅಭಿವೃದ್ಧಿ ಯೋಜನೆಗಳ ಸುರಿಮಳೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1790608095</loc>
+    <lastmod>2026-09-28T15:04:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-28T15:04:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ  ಕಾರ್ನರ್  ಸ್ಟೋನ್ ಕಾಲೇಜು ವಿದ್ಯಾರ್ಥಿಗಳು ಕ್ರೀಡಾ ಸ್ಪರ್ಧೆಗಳಲ್ಲಿ ರಾಜ್ಯಮಟ್ಟಕ್ಕೆ ಆಯ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1790308065</loc>
+    <lastmod>2026-09-25T03:45:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-25T03:45:00+00:00</news:publication_date>
+      <news:title>ದಿ. ಎಚ್ ಕೃಷ್ಣಸ್ವಾಮಿ ಪುಣ್ಯಸ್ಮರಣೆ ಅಂಗವಾಗಿ ಬೃಹತ್ ರಕ್ತದಾನ ಶಿಬಿರ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1790262395</loc>
+    <lastmod>2026-09-24T15:01:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-24T15:01:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ನಷ್ಟದಲ್ಲಿದ್ದ ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ವಿವಿಧೋದ್ದೇಶ ಸಹಕಾರ ಸಂಘ ಪ್ರಗತಿಯತ್ತ ಮುನ್ನಡೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1790256932</loc>
+    <lastmod>2026-09-24T13:34:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-24T13:34:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದ ಮಂತ್ರಾಲಯ ಕಂಪ್ಯೂಟರ್ ತರಬೇತಿ ಕೇಂದ್ರಕ್ಕೆ ಅತ್ಯುತ್ತಮ ರಾಜ್ಯ ಪ್ರಶಸ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1790160714</loc>
+    <lastmod>2026-09-23T10:49:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-23T10:49:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ-  ಆರ್ಯವೈಶ್ಯ ಸಂಘದ ನೂತನ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆ ಕಟ್ಟಡಕ್ಕೆ ಭೂಮಿ ಪೂಜೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-30----1790157429</loc>
+    <lastmod>2026-09-23T09:54:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-23T09:54:00+00:00</news:publication_date>
+      <news:title>ಸೆಪ್ಟೆಂಬರ್ 30  ಕೊಳ್ಳೇಗಾಲಕ್ಕೆ ಮುಖ್ಯಮಂತ್ರಿ ಡಿಕೆ ಶಿವಕುಮಾರ್ -  ಎಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ಅಧಿಕಾರಿಗಳ ಹೈ ವೋಲ್ಟೇಜ್ ಮೀಟಿಂಗ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1790071329</loc>
+    <lastmod>2026-09-22T10:00:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-22T10:00:00+00:00</news:publication_date>
+      <news:title>ಅಂಜುಮನ್ ಎ ಇಸ್ಲಾಮಿಯ ಸಮಿತಿ ಪದಾಧಿಕಾರಿಗಳಿಗೆ ಜೆಡಿಎಸ್ ನಿಂದ ಸನ್ಮಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789988623</loc>
+    <lastmod>2026-09-21T11:02:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-21T11:02:00+00:00</news:publication_date>
+      <news:title>ನೀರಿಗಾಗಿ ರೈತ ಮುಖಂಡರಿಂದ ಅನಿರ್ದಿಷ್ಟಾವಧಿ ಮುಷ್ಕರ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1789975458</loc>
+    <lastmod>2026-09-21T07:22:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-21T07:22:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಪ್ರತಿಭೆಗಳು ರಾಜ್ಯಮಟ್ಟದಲ್ಲಿ ಬೆಳಗಲಿ - ಕೊಳ್ಳೇಗಾಲ ಶಾಸಕ ಎ ಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ ಆಶಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789877904</loc>
+    <lastmod>2026-09-20T04:15:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-20T04:15:00+00:00</news:publication_date>
+      <news:title>ಹಿಂದಿ ಫಿಲಂ ಹೀರೋಗಳಂತೆ ಕಾಣುತ್ತೀರಿ... ಯಳಂದೂರು ಪತ್ರಕರ್ತರ ಡ್ರೆಸ್ ಕೋಡ್ ಗೆ ಶಾಸಕ ಎಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ ಖುಷಿಯಿಂದ ಮೆಚ್ಚುಗೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-5000--1789820907</loc>
+    <lastmod>2026-09-19T12:25:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-19T12:25:00+00:00</news:publication_date>
+      <news:title>ಕಾರ್ಯನಿರತ ಪತ್ರಕರ್ತರ ಧ್ವನಿ ಸಂಘದ ವತಿಯಿಂದ ಬೌದ್ಧ ಸಮ್ಮೇಳನಕ್ಕೆ 5000 ಕಾಣಿಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789637064</loc>
+    <lastmod>2026-09-17T09:22:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-17T09:22:00+00:00</news:publication_date>
+      <news:title>ಕ್ರೀಡೆಯಲ್ಲಿ ಜಿಲ್ಲಾ ಮತ್ತು ರಾಜ್ಯಮಟ್ಟದಲ್ಲಿ ಗೆದ್ದು ತಾಲೂಕಿಗೆ ಕೀರ್ತಿ ತರುವಂತೆ ಆರ್. ರಾಜೇಂದ್ರ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕರೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1789572994</loc>
+    <lastmod>2026-09-16T15:34:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-16T15:34:00+00:00</news:publication_date>
+      <news:title>ನನಗೆ ಸಮುದಾಯದ ಬಗ್ಗೆ ಕಾಳಜಿ ಇದೆ ನಿಮ್ಮ ಧ್ವನಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ - ಶಾಸಕ ಎಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789572421</loc>
+    <lastmod>2026-09-16T15:25:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-16T15:25:00+00:00</news:publication_date>
+      <news:title>ಸಮುದಾಯದ ಬಗ್ಗೆ ಕಾಳಜಿ ಇದೆ ನಿಮ್ಮ ಧ್ವನಿಯಾಗಿ ಕೆಲಸ ಮಾಡುತ್ತೇನೆ ಶಾಸಕ ಎಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789482392</loc>
+    <lastmod>2026-09-15T14:23:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-15T14:23:00+00:00</news:publication_date>
+      <news:title>ನಿಗದಿತ ಸಮಯದಲ್ಲಿ ವಿ ಬಿ ರಾಮ್ ಜಿ ಯೋಜನೆಯ ಹಣ ಪಾವತಿಸಲು ಚಾಮರಾಜನಗರ ಜಿಲ್ಲಾ ಮುಖ್ಯ ಕಾರ್ಯನಿರ್ವಹಣಾಧಿಕಾರಿ ಸೂಚನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789482185</loc>
+    <lastmod>2026-09-15T14:20:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-15T14:20:00+00:00</news:publication_date>
+      <news:title>ನೀರಿಗಾಗಿ ಪ್ರತಿಭಟನೆಗೆ ಇಳಿದ ಶಾಲಾ ವಿದ್ಯಾರ್ಥಿಗಳು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789482029</loc>
+    <lastmod>2026-09-15T14:18:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-15T14:18:00+00:00</news:publication_date>
+      <news:title>ರಾಮಪುರ ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಮುಂದೆ ನೀರಿಗಾಗಿ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789476837</loc>
+    <lastmod>2026-09-15T12:52:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-15T12:52:00+00:00</news:publication_date>
+      <news:title>ಸಮರ್ಪಕ ವಿದ್ಯುತ್ ಪೂರೈಕೆಗೆ ಗಮನಹರಿಸಲು ಅಧಿಕಾರಿಗಳಿಗೆ ಎಂ ಡಿ ಅರ್ಚನಾ ಸೂಚನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789452894</loc>
+    <lastmod>2026-09-15T06:12:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-15T06:12:00+00:00</news:publication_date>
+      <news:title>ಭರ್ಜರಿಯಾಗಿ ಗುಂಡು ಎಸೆಯುವ ಮೂಲಕ ದಸರಾ ಕ್ರೀಡಾಕೂಟಕ್ಕೆ ಚಾಲನೆ ನೀಡಿದ ಕೊಳ್ಳೇಗಾಲ ಶಾಸಕ ಎ ಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-54--1789294318</loc>
+    <lastmod>2026-09-13T10:10:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-13T10:10:00+00:00</news:publication_date>
+      <news:title>ಎಚ್ ಕೆ ಟ್ರಸ್ಟ್ ವತಿಯಿಂದ ಯಶಸ್ವಿಯಾಗಿ ನಡೆದ 54ನೇ ಉಚಿತ ಕಣ್ಣಿನ ತಪಾಸಣೆ ಶಿಬಿರ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789115045</loc>
+    <lastmod>2026-09-11T08:22:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-11T08:22:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಬಳಿ ಭೀಕರ ಅಪಘಾತ ಮೂರು ಯುವಕರ ಧಾರುಣ ಸಾವು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789114965</loc>
+    <lastmod>2026-09-11T08:20:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-11T08:20:00+00:00</news:publication_date>
+      <news:title>ಹನೂರಿನ ಗರಿಕೆಕಂಡಿ ಅರಣ್ಯ ಪ್ರದೇಶದಲ್ಲಿ ವಿಷ ಸೇವನೆ ಮಾಡಿ ಅಪರಿಚಿತ ವ್ಯಕ್ತಿ ಆತ್ಮಹತ್ಯೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789041305</loc>
+    <lastmod>2026-09-10T11:53:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-10T11:53:00+00:00</news:publication_date>
+      <news:title>ರಾಮಪುರದ ಪರಿಶಿಷ್ಟರ ಕಾಲೋನಿಯಲ್ಲಿ ಕುಡಿಯುವ ನೀರಿಗೆ ಹಾಹಾಕಾರ ಹಾಕರ ಖಾಲಿ ಬಿಂದಿಗೆ ಹಿಡಿದು ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1789008065</loc>
+    <lastmod>2026-09-10T02:38:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-10T02:38:00+00:00</news:publication_date>
+      <news:title>ಇಂದಿನಿಂದ ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಧಮ್ಮ ಪಯಣ ಜಾಗೃತಿ ಜಾಥಾ ಆರಂಭ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-23--1788869398</loc>
+    <lastmod>2026-09-08T12:08:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-08T12:08:00+00:00</news:publication_date>
+      <news:title>ಸೆಪ್ಟಂಬರ್ 23ರಂದು ಕೊಳ್ಳೇಗಾಲ ತಾಲೂಕು ಸಮಗ್ರ ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ವಿಧೋದ್ದೇಶ ಸಹಕಾರ ಸಂಘದ ಸರ್ವ ಸದಸ್ಯರ ವಾರ್ಷಿಕ ಮಹಾಸಭೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1788861461</loc>
+    <lastmod>2026-09-08T09:55:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-09-08T09:55:00+00:00</news:publication_date>
+      <news:title>ರಾಜ್ಯದಲ್ಲಿ ಛಾಯಾಚಿತ್ರಗ್ರಾಹಕರ ಅಕಾಡೆಮಿ ಸ್ಥಾಪನೆ ಆಗಲಿ ರಾಜ್ಯಾಧ್ಯಕ್ಷ ನಾಗೇಶ್ ಒತ್ತಾಯ </news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786465361</loc>
+    <lastmod>2026-08-11T16:19:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-11T16:19:00+00:00</news:publication_date>
+      <news:title>ಸರ್ಕಾರಿ  ಶಾಲೆಯಲ್ಲಿ ಮಧ್ಯಾಹ್ನದ ಬಿಸಿ ಊಟ ಮಾಡಿದ ಶಾಸಕ ಎ.ಆರ್ ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786378902</loc>
+    <lastmod>2026-08-10T16:20:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-10T16:20:00+00:00</news:publication_date>
+      <news:title>ಬಸ್ ಡಿಕ್ಕಿಯಾಗಿ ಮಹಿಳೆ ಧಾರಣ ಸಾವು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786378811</loc>
+    <lastmod>2026-08-10T16:18:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-10T16:18:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ತಾಲೂಕು ಕಾರ್ಯನಿರತ ಪತ್ರಕರ್ತರ ಧ್ವನಿ ಸಂಘದ ಅಧ್ಯಕ್ಷರಾಗಿ ಎಸ್ ನಟರಾಜು ಆಯ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786378716</loc>
+    <lastmod>2026-08-10T16:15:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-10T16:15:00+00:00</news:publication_date>
+      <news:title>ನಾಗರ ಅಮಾವಾಸ್ಯೆ ಹಿನ್ನೆಲೆ ಮಹದೇಶ್ವರ ಬೆಟ್ಟಕ್ಕೆ ಭಕ್ತರ ಕಾಲ್ನಡಿಗೆ ಪಾದಯಾತ್ರೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786269720</loc>
+    <lastmod>2026-08-09T09:58:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-09T09:58:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಭೀಕರ ಅಪಘಾತ ಇಬ್ಬರು ಸಾವು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786251669</loc>
+    <lastmod>2026-08-09T04:59:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-09T04:59:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು : ಕಾಡಾನೆ ದಾಳಿಗೆ ಫಾರೆಸ್ಟ್  ವಾಚರ್ ಬಲಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786070977</loc>
+    <lastmod>2026-08-07T02:47:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-07T02:47:00+00:00</news:publication_date>
+      <news:title>ಧುಮ್ಮಿಕ್ಕಿ ಹರಿಯುತ್ತಿರುವ ಹೊಗೆನಕಲ್ ಫಾಲ್ಸ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786070870</loc>
+    <lastmod>2026-08-07T02:46:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-07T02:46:00+00:00</news:publication_date>
+      <news:title>ನೀರಿನ ಅಭಾವ ಪರಿಹರಿಸಲು ತುರ್ತು ಕ್ರಮ ಕೈಗೊಳ್ಳುವಂತೆ ಶಾಸಕ ಮಂಜುನಾಥ್ ಅಧಿಕಾರಿಗಳಿಗೆ ಸೂಚನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1786070705</loc>
+    <lastmod>2026-08-07T02:43:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-07T02:43:00+00:00</news:publication_date>
+      <news:title>ಬಂಡಳ್ಳಿ ಕೆರೆ ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿ ವೀಕ್ಷಿಸಿದ ಶಾಸಕ ಮಂಜುನಾಥ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=-10--1785935194</loc>
+    <lastmod>2026-08-05T13:04:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-05T13:04:00+00:00</news:publication_date>
+      <news:title>ಬುದ್ಧಿಮಾಂದ್ಯ ಮಹಿಳೆ ಮೇಲೆ ಅತ್ಯಾಚಾರ ಎಸಗಿದ್ದ ಆರೋಪಿಗೆ 10 ವರ್ಷ ಜೈಲು ಶಿಕ್ಷೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785855237</loc>
+    <lastmod>2026-08-04T14:52:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-04T14:52:00+00:00</news:publication_date>
+      <news:title>ಸಚಿವ ಪುಟ್ಟರಂಗಶೆಟ್ಟಿ ಶಾಸಕ ಕೃಷ್ಣಮೂರ್ತಿ ಎದುರ್ ಎದುರು ಬಂದಾಗ ಮಾತಿಲ್ಲ ಕಥೆ ಇಲ್ಲ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785852888</loc>
+    <lastmod>2026-08-04T14:13:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-04T14:13:00+00:00</news:publication_date>
+      <news:title>ಹಡಪದ ಅಪ್ಪಣ್ಣನವರ ಆದರ್ಶ ಬದುಕು ಸಮಾಜಕ್ಕೆ ಉತ್ತಮ ಕೊಡುಗೆ‌- ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785852809</loc>
+    <lastmod>2026-08-04T14:12:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-04T14:12:00+00:00</news:publication_date>
+      <news:title>ನೂತನ ಸಚಿವ ಪುಟ್ಟರಂಗಶೆಟ್ಡಿ ರವರನ್ನು ಆತ್ಮೀಯವಾಗಿ ಬರಮಾಡಿಕೊಂಡ ಶಾಸಕ ಎ.ಆರ್.ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785847234</loc>
+    <lastmod>2026-08-04T12:39:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-04T12:39:00+00:00</news:publication_date>
+      <news:title>ಹೆಚ್ಚಿದ ಚಿರತೆ ಹಾವಳಿಯಿಂದ ಗ್ರಾಮಸ್ಥರಲ್ಲಿ ಭೀತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785753321</loc>
+    <lastmod>2026-08-03T10:31:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-03T10:31:00+00:00</news:publication_date>
+      <news:title>ಒಡೆಯರಪಾಳ್ಯದಲ್ಲಿ ನೀರಿನ ಹಾಹಾಕಾರಕ್ಕೆ‌ಆಸರೆಯಾದ ಸಮಾಜ ಸೇವಕ ನಿಶಾಂತ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785656573</loc>
+    <lastmod>2026-08-02T07:39:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-02T07:39:00+00:00</news:publication_date>
+      <news:title>ವಯೋನಿವೃತ್ತಿ ಹೊಂದಿದ ಪ್ರಾಂಶುಪಾಲರಾದ ದಾಕ್ಷಾಯಿಣಿಗೆ ಬೀಳ್ಕೊಡುಗೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785656398</loc>
+    <lastmod>2026-08-02T07:37:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-02T07:37:00+00:00</news:publication_date>
+      <news:title>ಕರ್ನಾಟಕ ರಕ್ಷಣಾ ವೇದಿಕೆ ಪ್ರವೀಣ್ ಶೆಟ್ಟಿ ಬಣದಿಂದ ಪಂಜಿನ ಮೆರವಣಿಗೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785598814</loc>
+    <lastmod>2026-08-01T15:38:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-01T15:38:00+00:00</news:publication_date>
+      <news:title>ಜಯಕರ್ನಾಟಕ ಜನಪರ ವೇದಿಕೆಯಿಂದ ರಾಜ್ಯದ್ಯಕ್ಷರ ಹುಟ್ಟು ಹಬ್ಬ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785598715</loc>
+    <lastmod>2026-08-01T15:36:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-08-01T15:36:00+00:00</news:publication_date>
+      <news:title>ಪುಟ್ ಬಾತ್ ಅತಿಕ್ರಮಣ ತೆರವು ವೇಳೆ ಪೆಟ್ರೋಲ್ ಎರಚಲು ಯತ್ನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785502302</loc>
+    <lastmod>2026-07-31T12:50:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-31T12:50:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ- ವಿದ್ಯಾರ್ಥಿ ನಿಲಯದ ಭೂಮಿಯಲ್ಲಿ ಅಚ್ಗಾಳ್ ಯಾತ್ರಿ ನಿವಾಸ್ ಕಡ್ಟಡವೇ...? ವಿದ್ಯುತ್ ಮತ್ತು ನೀರು ಸರಬರಾಜು ಕಡಿತಗೊಳಿಸಲು ಜಿಲ್ಲಾಧಿಕಾರಿ ಸೂಚನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785490882</loc>
+    <lastmod>2026-07-31T09:40:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-31T09:40:00+00:00</news:publication_date>
+      <news:title>ಕೆಪಿಸಿಸಿ ಮಾಜಿ ಕಾರ್ಯಾಧ್ಯಕ್ಷ ದಿ.ದೃವ ನಾರಾಯಣ್ ಹುಟ್ಟು ಹಬ್ಬ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1785490804</loc>
+    <lastmod>2026-07-31T09:38:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-31T09:38:00+00:00</news:publication_date>
+      <news:title>ಕಾವೇರಿ ತೀರ್ಪು ಖಂಡಿಸಿ ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ರೈತರಿಂದ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785467104</loc>
+    <lastmod>2026-07-31T03:03:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-31T03:03:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ - ದೇವಾಂಗ ಸಮುದಾಯದ ವಿದ್ಯಾರ್ಥಿಗಳ ವಿದ್ಯಾರ್ಥಿ ನಿಲಯಕ್ಕೆ ಮಂಜುರಾದ ಭೂಮಿ ಎಲ್ಲಿ ?</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785422693</loc>
+    <lastmod>2026-07-30T14:39:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-30T14:39:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ವಿವಿಧ ಬೇಡಿಕೆಗಳಿಗೆ ಒತ್ತಾಯಿಸಿ ರೈತರಿಂದ ಪ್ರತಿಭಟನೆ </news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785403399</loc>
+    <lastmod>2026-07-30T09:21:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-30T09:21:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ - ಜೆಡಿಎಸ್ ವತಿಯಿಂದ ಶ್ರೀಮತಿ ಚೆನ್ನಮ್ಮ ದೇವೇಗೌಡರಿಗೆ ಶ್ರದ್ಧಾಂಜಲಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785395924</loc>
+    <lastmod>2026-07-30T07:14:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-30T07:14:00+00:00</news:publication_date>
+      <news:title>ಅಂಧನಿಗೆ ಬೈಕ್ ಡಿಕ್ಕಿ ‌- ಕಾಲಿನ ಮೂಳೆ ಮುರಿತ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785385467</loc>
+    <lastmod>2026-07-30T04:22:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-30T04:22:00+00:00</news:publication_date>
+      <news:title>ಮಹದೇಶ್ವರ ಬೆಟ್ಟ - ಮೂರು ಕೋಟಿಗೂ ಮಿಗಿಲು ಕಾಣಿಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1785385340</loc>
+    <lastmod>2026-07-30T04:20:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-30T04:20:00+00:00</news:publication_date>
+      <news:title>ಬೆಂಗಳೂರು- ರಾಜ್ಯ ಮಕ್ಕಳ ಸಾಹಿತ್ಯ ಪರಿಷತ್ತು ವತಿಯಿಂದ ಬಡ ಮಕ್ಕಳಿಗೆ ಸಮವಸ್ತ್ರ ವಿತರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1784902165</loc>
+    <lastmod>2026-07-24T14:07:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-24T14:07:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಕ್ಷೇತ್ರ - ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳಿಗೆ ಶಾಸಕ ಮಂಜುನಾಥ್ ಭೂಮಿ ಪೂಜೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1784887418</loc>
+    <lastmod>2026-07-24T10:01:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-24T10:01:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಕ್ಷೇತ್ರದ ಭಗೀರಥ ಶಾಸಕ ಮಂಜುನಾಥ್ - ಉಪ್ಪಾರ ಹಾಗೂ ಕಾಂಗ್ರೆಸ್ ಮುಖಂಡ ಶಿವಕುಮಾರ್ ಬಣ್ಣನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1784858440</loc>
+    <lastmod>2026-07-24T01:59:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-24T01:59:00+00:00</news:publication_date>
+      <news:title>ಪಾಲಾರ್ ಗ್ರಾಮಕ್ಕೆ ಮೂಲಭೂತ ಸೌಕರ್ಯ - ಸಂಸದ ಸುನೀಲ್ ಬೋಸ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784636818</loc>
+    <lastmod>2026-07-21T12:25:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-21T12:25:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಬ್ಲಾಕ್ ಕಾಂಗ್ರೆಸ್ ಕಾನೂನು, ಮಾನವ ಹಕ್ಕುಗಳು ಮತ್ತು ಮಾಹಿತಿ ಹಕ್ಕು ವಿಭಾಗದ ನೂತನ ಅಧ್ಯಕ್ಷರಾಗಿ ಡಿ. ಕೆಂಪಯ್ಯ ನೇಮಕ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1784636520</loc>
+    <lastmod>2026-07-21T12:19:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-21T12:19:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಮಳೆ ಅಭಾವ ತಕ್ಷಣ ಜನರ ಸಂಕಷ್ಟಗಳಿಗೆ ಸ್ಪಂದಿಸಲು ಶಾಸಕ ಮಂಜುನಾಥ್ ಅಧಿಕಾರಿಗಳಿಗೆ ಸೂಚನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784615610</loc>
+    <lastmod>2026-07-21T06:31:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-21T06:31:00+00:00</news:publication_date>
+      <news:title>ಹೆಚ್ಚಾದ ಚಿರತೆ ಹಾವಳಿ ಮತ್ತೋಂದು ಕರು ಬಲಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784554839</loc>
+    <lastmod>2026-07-20T13:38:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-20T13:38:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಲಯನ್ಸ್ ಕ್ಲಬ್ ವತಿಯಿಂದ ಕಣ್ಣಿನ ತಪಾಸಣೆ ಶಿಬಿರ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1784554202</loc>
+    <lastmod>2026-07-20T13:27:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-20T13:27:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ನಿತ್ರಾಣಗೊಂಡಿದ್ದ ಚಿರತೆ ಸಾವು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784394035</loc>
+    <lastmod>2026-07-18T16:57:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-18T16:57:00+00:00</news:publication_date>
+      <news:title>ಮಾಜಿ ಪ್ರಧಾನಿ ದೇವೇಗೌಡ ಪತ್ನಿ ಚೆನ್ನಮ್ಮ ನಿಧನಕ್ಕೆ ಹನೂರು ಶಾಸಕ ಮಂಜುನಾಥ್ ತೀವ್ರ ಸಂತಾಪ </news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784375002</loc>
+    <lastmod>2026-07-18T11:41:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-18T11:41:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು: ವರ್ಷ ಕಳೆದರೂ ದುರಸ್ತಿ ಕಾಣದ ಕೌದಳ್ಳಿ ಶುದ್ಧ ನೀರಿನ ಘಟಕ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784373090</loc>
+    <lastmod>2026-07-18T11:04:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-18T11:04:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಕೆರೆ ಅಭಿವೃದ್ಧಿ ಪಡಿಸಿದ ಬಿಜೆಪಿ ಹಿಂದುಳಿದ ಮೋರ್ಚಾ ಜಿಲ್ಲಾಧ್ಯಕ್ಷ ವೆಂಕಟೇಶ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784305520</loc>
+    <lastmod>2026-07-17T16:20:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-17T16:20:00+00:00</news:publication_date>
+      <news:title>ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳಿಗೆ ಶಾಸಕ ಮಂಜುನಾಥ್ ಗುದ್ದಲಿ ಪೂಜೆ </news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784256527</loc>
+    <lastmod>2026-07-17T02:46:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-17T02:46:00+00:00</news:publication_date>
+      <news:title>ಮಹದೇಶ್ವರಬೆಟ್ಟ ಪ್ರಾಧಿಕಾರ ಕಾರ್ಯದರ್ಶಿ ಎಈ ರಘು ಎತ್ತಂಗಡಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1784208624</loc>
+    <lastmod>2026-07-16T13:28:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-16T13:28:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಹಣ ಸುಲಿಗೆ ಅಯಾಜ್ ಕನ್ನಡಿಗ ಸೇರಿ ಮೂವರ ಬಂಧನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1783909273</loc>
+    <lastmod>2026-07-13T02:19:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-13T02:19:00+00:00</news:publication_date>
+      <news:title>ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ಜಯಂತಿ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1783909169</loc>
+    <lastmod>2026-07-13T02:17:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-13T02:17:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಯುವ ಕರ್ನಾಟಕ ವೇದಿಕೆ ವತಿಯಿಂದ ಶ್ರದ್ಧಾಂಜಲಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1783909050</loc>
+    <lastmod>2026-07-13T02:15:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-13T02:15:00+00:00</news:publication_date>
+      <news:title>ಹೆಚ್.ಕೆ.ಟ್ರಸ್ಟ್ ವತಿಯಿಂದ ಕಣ್ಣಿನ ತಪಾಸಣೆ ಶಿಭಿರ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1783772978</loc>
+    <lastmod>2026-07-11T12:28:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-11T12:28:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ :ಡಾ.ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಭವನ ಉದ್ಘಾಟನೆಗೆ ಕೂಡಿ ಬಂತು ಕಾಲ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1783697865</loc>
+    <lastmod>2026-07-10T15:36:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-07-10T15:36:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಅಂಬೇಡ್ಕರ್ ಭವನ ಉದ್ಘಾಟನೆಗೆ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಜೊತೆಗೆ ಮಹತ್ವದ ಸಭೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1782831307</loc>
+    <lastmod>2026-06-30T14:52:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-06-30T14:52:00+00:00</news:publication_date>
+      <news:title>ಕಾಲು ನೋವಿನಿಂದ ಬಳಲುತ್ತಿರುವ ಶಾಸಕ ಎ.ಆರ್.ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1782280129</loc>
+    <lastmod>2026-06-24T05:46:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-06-24T05:46:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಪತ್ರಕರ್ತರ ಸಂಘದ ಅಧ್ಯಕ್ಷ ದೇವರಾಜನಾಯ್ಡು ಜಮೀನಲ್ಲಿ ಸಾಯಿಬಾಬ ಮಂದಿರ ನಿರ್ಮಾಣ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1782280019</loc>
+    <lastmod>2026-06-24T05:45:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-06-24T05:45:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಲಯನ್ಸ್ ನೂತನ ಅಧ್ಯಕ್ಷರಾಗಿ ಬಿ.ಎಂ.ಪುಟ್ಟಮಾದಪ್ಪ ಆಯ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=----1782053136</loc>
+    <lastmod>2026-06-21T14:41:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-06-21T14:41:00+00:00</news:publication_date>
+      <news:title>ಚಾಮರಾಜನಗರ- ಅಂಬೇಡ್ಕರ್ ಗೆ ಅವಮಾನ ಪ್ರಕರಣ :  ಜಿಲ್ಲೆಗೆ ಸಚಿವ ಸ್ಥಾನ ಡೌಟ್..,?</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=--1782039563</loc>
+    <lastmod>2026-06-21T10:57:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-06-21T10:57:00+00:00</news:publication_date>
+      <news:title>ವಜಾಗೊಂಡಿದ್ದ ನೌಕರ ಚೇತನ್ ಎಂಬಾತನಿಂದ  ಕೃಷಿ ಇಲಾಖೆಯ ಅಧಿಕೃತ ಕಡತಗಳು ಸಾಮಾಜಿಕ ಜಾಲತಾಣದಲ್ಲಿ ಬಹಿರಂಗ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-sescom-staff-seriously-injured-in-bike-collision-1776356788</loc>
+    <lastmod>2026-04-08T18:25:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-04-08T18:25:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಬೈಕ್ ಡಿಕ್ಕಿ ಸೆಸ್ಕಾಂ ಸಿಬ್ಬಂದಿಗೆ ತೀವ್ರ ಪೆಟ್ಟು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=chief-minister-s-gold-medal-to-asi-shivakumar-an-intelligence-officer-in-kollegala-bhimanagar-mysore-1776091285</loc>
+    <lastmod>2026-04-03T16:40:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-04-03T16:40:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಭೀಮನಗರದ ಮೈಸೂರಿನಲ್ಲಿ ಇರುವ ಗುಪ್ತಚರ ಎಎಸ್ಐ ಶಿವಕುಮಾರ್ ಗೆ ಮುಖ್ಯಮಂತ್ರಿ ಗಳ ಚಿನ್ನದ ಪದಕ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-family-development-through-women-empowerment-mla-a-r-krishnamurthy-1776091244</loc>
+    <lastmod>2026-04-01T16:40:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-04-01T16:40:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಮಹಿಳಾ ಸಬಲೀಕರಣದಿಂದ ಕುಟುಂಬದ ಅಭಿವೃದ್ಧಿ – ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=a-heartwarming-farewell-to-retired-sescom-aee-m-raju-1776091204</loc>
+    <lastmod>2026-03-31T16:39:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-03-31T16:39:00+00:00</news:publication_date>
+      <news:title>ನಿವೃತ್ತಿಯಾದ ಸೆಸ್ಕಾಂ ಎಇಇ ಎಂ ರಾಜು ಅವರಿಗೆ ಹೃದಯಸ್ಪರ್ಶಿ ಬೀಳ್ಕೊಡುಗೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-sescom-aee-m-raju-felicitated-by-committee-on-guarantee-schemes-1776091149</loc>
+    <lastmod>2026-03-18T16:37:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-03-18T16:37:00+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ- ಸೆಸ್ಕಾಂ ಎಇಇ ಎಂ.ರಾಜು ಅವರಿಗೆ ಗ್ಯಾರಂಟಿ ಯೋಜನೆಗಳ ಸಮಿತಿ ವತಿಯಿಂದ ಸನ್ಮಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-sescom-power-man-day-celebration-held-with-grandeur-992</loc>
+    <lastmod>2026-03-07T17:10:51+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-03-07T17:10:51+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ - ವಿಜೃಂಭಣೆಯಿಂದ ನಡೆದ‌ ಸೆಸ್ಕಾಂ ಪವರ್ ಮ್ಯಾನ್‌ ದಿನಾಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=490-crores-for-hanur-constituency-irrigation-project-minister-mahadevappa-and-mp-sunil-bose-fulfilled-their-promise-988</loc>
+    <lastmod>2026-03-07T11:35:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-03-07T11:35:00+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಕ್ಷೇತ್ರಕ್ಕೆ ನೀರಾವರಿ ಯೋಜನೆಗೆ 490 ಕೋಟಿ - ಕೊಟ್ಟ ಮಾತಿನಂತೆ ನಡೆದ ಸಚಿವ ಮಹಾದೇವಪ್ಪ ಮತ್ತು ಸಂಸದ ಸುನೀಲ್ ಬೋಸ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=farmers-association-insists-for-development-of-doddinduwadi-kanakagiri-road-in-kollegala-taluk-984</loc>
+    <lastmod>2026-03-06T15:50:48+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-03-06T15:50:48+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ತಾಲ್ಲೂಕಿನ ದೊಡ್ಡಿಂದುವಾಡಿ - ಕನಕಗಿರಿ ರಸ್ತೆ ಅಭಿವೃದ್ಧಿಗೆ ರೈತ ಸಂಘ ಒತ್ತಾಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=birthday-celebration-of-mla-ar-krishnamurthy-s-son-srivardhan-980</loc>
+    <lastmod>2026-03-05T16:21:18+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-03-05T16:21:18+00:00</news:publication_date>
+      <news:title>ಶಾಸಕ ಎ.ಆರ್.ಕೃಷ್ಣಮೂರ್ತಿ ಪುತ್ರ ಶ್ರೀವರ್ಧನ್ ಅವರ ಹುಟ್ಟು ಹಬ್ಬ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=rajagopal-was-elected-as-the-president-of-kollegala-sattegala-farmers-co-operative-society-975</loc>
+    <lastmod>2026-02-24T13:55:24+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-02-24T13:55:24+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ- ಸತ್ತೇಗಾಲ ಕೃಷಿ ಪತ್ತಿನ ಸಹಕಾರ ಸಂಘದ ಅಧ್ಯಕ್ಷರಾಗಿ ರಾಜಗೋಪಾಲ್ ಆಯ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-massive-protest-by-right-wing-community-condemning-injustice-in-inner-reservation-971</loc>
+    <lastmod>2026-02-19T16:30:32+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-02-19T16:30:32+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ- ಒಳ ಮೀಸಲಾತಿಯಲ್ಲಿ ಅನ್ಯಾಯ ಖಂಡಿಸಿ ಬಲಗೈ ಸಮುದಾಯದಿಂದ ಬೃಹತ್ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-mla-served-food-to-civil-servants-a-r-krishnamurthy-964</loc>
+    <lastmod>2026-02-11T16:59:04+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-02-11T16:59:04+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಪೌರಕಾರ್ಮಿಕರಿಗೆ ಊಟ ಬಡಿಸಿದ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-municipality-saving-budget-presentation-by-district-collector-mr-roopa-958</loc>
+    <lastmod>2026-02-10T18:43:12+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-02-10T18:43:12+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ನಗರಸಭೆ - ಜಿಲ್ಲಾಧಿಕಾರಿ ಶ್ರೀ ರೂಪ ಅವರಿಂದ ಉಳಿತಾಯ ಬಜೆಟ್ ಮಂಡನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=selection-of-directors-for-sattegala-agricultural-farmers-co-operative-society-of-kollegala-taluk-954</loc>
+    <lastmod>2026-02-09T11:21:19+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-02-09T11:21:19+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ತಾಲ್ಲೂಕಿನ ಸತ್ತೇಗಾಲ ಕೃಷಿ ಪತ್ತಿನ ಸಹಕಾರ ಸಂಘಕ್ಕೆ ನಿರ್ದೇಶಕರ ಅಯ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kolegal-guarantee-plans-949</loc>
+    <lastmod>2026-01-17T08:28:16+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-01-17T08:28:16+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಗ್ಯಾರೆಂಟಿ ಯೋಜನೆಗಳಿಂದ ನವ ಕರ್ನಾಟಕ ನಿರ್ಮಾಣ - ಶಾಸಕ ಎ.ಆರ್.ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=biligirirangan-betta-agni-duranta-945</loc>
+    <lastmod>2026-01-13T09:33:46+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-01-13T09:33:46+00:00</news:publication_date>
+      <news:title>ಬಿಳಿಗಿರಿರಂಗನ ಬೆಟ್ಟ: ಅಗ್ನಿ ದುರಂತದಲ್ಲಿ ಅಂಗಡಿ ಕಳೆದು ಕೊಂಡವರಿಗೆ ಹೊಸದಾಗಿ ಅಂಗಡಿ ನಿರ್ಮಾಣ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegaladalli-2-940</loc>
+    <lastmod>2026-01-13T09:23:07+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-01-13T09:23:07+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳಿಗೆ ಶಾಸಕ ಎ.ಆರ್.ಕೃಷ್ಣಮೂರ್ತಿ ಚಾಲನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kokola-4-931</loc>
+    <lastmod>2026-01-06T08:09:17+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-01-06T08:09:17+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ತಾಲ್ಲೂಕಿನ ಜಕ್ಕಳ್ಳಿ ಗ್ರಾಮದಲ್ಲಿ ರೈತ ಸಂಘದ ಶಾಖೆ ಉದ್ಘಾಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-development-927</loc>
+    <lastmod>2026-01-05T08:14:12+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-01-05T08:14:12+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಕ್ಷೇತ್ರದ ಅಭಿವೃದ್ಧಿಗೆ ಪ್ರಾಮಾಣಿಕ ಪ್ರಯತ್ನ - ಶಾಸಕ ಎಂ.ಆರ್. ಮಂಜುನಾಥ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kokola-3-923</loc>
+    <lastmod>2026-01-03T18:03:38+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2026-01-03T18:03:38+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಅಗಲಿದ ಛಾಯಾಗ್ರಾಹಕ ಹಬೀಬ್ ಗೆ ಶ್ರದ್ಧಾಂಜಲಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-press-union-919</loc>
+    <lastmod>2025-12-24T15:58:20+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-24T15:58:20+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಕಾರ್ಯನಿರತ ಪತ್ರಕರ್ತರ ಸಂಘಕ್ಕೆ ನೂತನ ಪದಾಧಿಕಾರಿಗಳ ಆಯ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=money-scam-escaped-915</loc>
+    <lastmod>2025-12-20T08:42:15+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-20T08:42:15+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಹಲವರಿಗೆ ಹಣ ವಂಚಿಸಿ ಪರಾರಿಯಾಗಿದ್ದ ಶರವಣನ ಬಂಧನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kho-kho-uniforms-912</loc>
+    <lastmod>2025-12-19T16:30:17+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-19T16:30:17+00:00</news:publication_date>
+      <news:title>ಖೋ ಖೋ ತಂಡದ ಮಕ್ಕಳಿಗೆ ಸಮವಸ್ತ್ರ ವಿತರಿಸಿ ಶುಭ ಹಾರೈಸಿದ ಡಾ.ಗುರುಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=chikkalluru-tellanu-908</loc>
+    <lastmod>2025-12-18T20:16:32+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-18T20:16:32+00:00</news:publication_date>
+      <news:title>ಚಿಕ್ಕಲ್ಲೂರು ಮತ್ತು ತೆಳ್ಳನೂರು ಗ್ರಾಮ ಪಂಚಾಯತಿ ವ್ಯಾಪ್ತಿಯ ಕೆಲವು ಗ್ರಾಮಗಳಲ್ಲಿ ಡಿ. 20 ರಿಂದ 22 ರವರೆಗೆ ವಿದ್ಯುತ್ ಅಡಚಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=bandhu-khyata-kaviyitri-905</loc>
+    <lastmod>2025-12-18T14:37:13+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-18T14:37:13+00:00</news:publication_date>
+      <news:title>ಬಂಧು - ಖ್ಯಾತ ಕವಿಯಿತ್ರಿ ರಶ್ಮಿ ಕೆ ವಿಶ್ವನಾಥ್ ಅವರ  ಅರ್ಥಪೂರ್ಣ ಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollagal-yuvathi-naapatte-899</loc>
+    <lastmod>2025-12-18T12:21:12+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-18T12:21:12+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ - ಪಾಳ್ಯ ಗ್ರಾಮದಿಂದ ಯುವತಿ ನಾಪತ್ತೆ . ಠಾಣೆಗೆ ದೂರು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kamagere-nadaprabh-888</loc>
+    <lastmod>2025-12-15T14:51:40+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-15T14:51:40+00:00</news:publication_date>
+      <news:title>ಕಾಮಗೆರೆ ಗ್ರಾಮದಲ್ಲಿ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ನಾಮಫಲಕ ಅನಾವರಣ ಹಾಗೂ ಮಾನಸ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಯ ಬಾಬು ಅವರಿಗೆ ಸನ್ಮಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=maanas-shikshana-babu-dodda-884</loc>
+    <lastmod>2025-12-15T12:04:50+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-15T12:04:50+00:00</news:publication_date>
+      <news:title>ಮಾನಸ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಯ ಬಾಬು ಅವರಿಗೆ ದೊಡ್ಡಿಂದುವಾಡಿಯಲ್ಲಿ ಸನ್ಮಾನ ಹಾಗೂ ನಾಡಪ್ರಭು ಕೆಂಪೇಗೌಡ ನಾಮಫಲಕ ಅನಾವರಣ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-forest-881</loc>
+    <lastmod>2025-12-14T17:22:38+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-14T17:22:38+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಕುವೆಂಪು ಆಶಯದಂತೆ ನಡೆದ ಮದುವೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=tamil-nadu-rice-smuggling-877</loc>
+    <lastmod>2025-12-13T20:21:50+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-13T20:21:50+00:00</news:publication_date>
+      <news:title>ತತಮಿಳುನಾಡು ಕಡೆಗೆ ಭತ್ತದ ಹುಲ್ಲು ಅಕ್ರಮವಾಗಿ ಸಾಗಣೆ - ಚಾಮರಾಜನಗರ ಜಿಲ್ಲಾ ಆಡಳಿತ ಮೌನವೇಕೆ ?</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=chikkalooru-january-3-to-7-872</loc>
+    <lastmod>2025-12-12T16:49:21+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-12T16:49:21+00:00</news:publication_date>
+      <news:title>ಜನವರಿ 3 ರಿಂದ 7 ರವರೆಗೆ ಚಿಕ್ಕಲ್ಲೂರು ಜಾತ್ರೆ - ಶಾಸಕ ಮಂಜುನಾಥ್ ಅಧ್ಯಕ್ಷತೆಯಲ್ಲಿ ಪೂರ್ವಭಾವಿ ಸಭೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegalu-865</loc>
+    <lastmod>2025-12-10T14:58:57+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-10T14:58:57+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಿಂದ ವರ್ಗಾವಣೆಗೊಂಡ ಅಕ್ಷರ ದಾಸೋಹ ಸಹಾಯಕ ನಿರ್ದೇಶಕ ರಂಗಸ್ವಾಮಿ ಅವರಿಗೆ ಬೀಳ್ಕೊಡುಗೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=po-862</loc>
+    <lastmod>2025-12-10T14:51:17+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-10T14:51:17+00:00</news:publication_date>
+      <news:title>ಪೋಟೋ ಗ್ರಾಫರ್ ಹಬೀಬ್ ನಿಧನಕ್ಕೆ ಕೊಳ್ಳೇಗಾಲ ಪತ್ರಕರ್ತರಿಂದ ಸಂತಾಪ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kolligala-ds-jayanna-859</loc>
+    <lastmod>2025-12-10T08:22:55+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-10T08:22:55+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ - ಮಾಜಿ ಶಾಸಕ ದಿ.ಎಸ್ ಜಯಣ್ಣ ಅವರ ಪ್ರಥಮ ವರ್ಷದ ಪುಣ್ಯಸ್ಮರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-slum-board-854</loc>
+    <lastmod>2025-12-09T08:27:40+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-09T08:27:40+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ - ಸ್ಲಮ್ ಬೋರ್ಡ್ ಮನೆಗಳಿಗೆ ಇ - ಸ್ವತ್ತು ನೀಡುವಂತೆ ಒತ್ತಾಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=dr-b-r-ambedkar-parinirvana-day-collegala-850</loc>
+    <lastmod>2025-12-06T20:27:53+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-06T20:27:53+00:00</news:publication_date>
+      <news:title>ಡಾ.ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಪರಿನಿರ್ವಾಣ ದಿನದ ಅಂಗವಾಗಿ ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಮೊಂಬತ್ತಿ ಮೆರವಣಿಗೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-ksrtc-depot-846</loc>
+    <lastmod>2025-12-06T18:40:40+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-06T18:40:40+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಕೆ.ಎಸ್.ಆರ್. ಟಿ.ಸಿ ಡಿಪೋನಲ್ಲಿ ಡಾ.ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಪರಿನಿರ್ವಾಣ ದಿನಾಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hk-memorial-trust-ji-kannada-843</loc>
+    <lastmod>2025-12-06T13:05:09+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-06T13:05:09+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಹೆಚ್.ಕೆ.ಮೆಮೋರಿಯಲ್ ಟ್ರಸ್ಟ್ ಮತ್ತು ಜೀ ಕನ್ನಡ ವಾಹಿನಿ ಸಹಯೋಗದಲ್ಲಿ ಡಿಸೆಂಬರ್ 19 ಮತ್ತು 20 ರಂದು ಸಂಗೀತ ಮನೋರಂಜನಾ ಕಾರ್ಯಕ್ರಮ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=mulluru-kollegal-839</loc>
+    <lastmod>2025-12-06T08:32:58+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-06T08:32:58+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ತಾಲ್ಲೂಕಿನ ಮುಳ್ಳೂರು ಗ್ರಾಮದ ಯುವತಿ ನಾಪತ್ತೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=government-employees-union-836</loc>
+    <lastmod>2025-12-06T08:29:53+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-06T08:29:53+00:00</news:publication_date>
+      <news:title>ಸರ್ಕಾರಿ ನೌಕರರ ಸಂಘದಿಂದ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಅವರಿಗೆ ಸನ್ಮಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=knife-tooth-injury-832</loc>
+    <lastmod>2025-12-04T17:33:07+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-04T17:33:07+00:00</news:publication_date>
+      <news:title>ಚಾಕುವಿನಿಂದ ಹಲ್ಲೆಗೆ ಒಳಗಾಗಿದ್ದ ಕಾಂಗ್ರೆಸ್ ಯುವ ಮುಖಂಡನ ಕ್ಷೇಮ ವಿಚಾರಿಸಿದ‌ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=satte-829</loc>
+    <lastmod>2025-12-04T16:19:42+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-04T16:19:42+00:00</news:publication_date>
+      <news:title>ಸತ್ತೇಗಾಲ ಬೈಪಾಸ್ ಹೆದ್ದಾರಿಯಲ್ಲಿ ರಸ್ತೆ ಸುರಕ್ಷತೆಗೆ ಕ್ರಮ - ಶಾಸಕ ಎಂ ಆರ್ ಮಂಜುನಾಥ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanur-irrigation-plans-826</loc>
+    <lastmod>2025-12-03T14:06:51+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-03T14:06:51+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಕ್ಷೇತ್ರದ ನೀರಾವರಿ ಯೋಜನೆಗಳನ್ನು ಸಂಸದ ಸುನೀಲ್ ಬೋಸ್ ಅನುಷ್ಠಾನಕ್ಕೆ ತರುತ್ತಾರೆ : ಕೆಪಿಸಿಸಿ ಜಿಲ್ಲಾ ವಕ್ತಾರ ಎಸ್.ಶಿವಕುಮಾರ್ ಮಧುವನಹಳ್ಳಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-congress-youth-leader-knife-822</loc>
+    <lastmod>2025-12-03T10:59:17+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-03T10:59:17+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ - ಕಾಂಗ್ರೆಸ್ ಯುವ ಮುಖಂಡನಿಗೆ ಚಾಕು ಇರಿತ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=bjp-constitution-change-818</loc>
+    <lastmod>2025-12-02T17:59:52+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-12-02T17:59:52+00:00</news:publication_date>
+      <news:title>ಬಿಜೆಪಿ ಪಕ್ಷ ಇರೋವರೆಗೂ ಸಂವಿಧಾನ ಬದಲಾವಣೆ ಇಲ್ಲ : ಛಲವಾದಿ ನಾರಾಯಣ ಸ್ವಾಮಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hospapur-kannada-815</loc>
+    <lastmod>2025-11-30T15:48:21+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-30T15:48:21+00:00</news:publication_date>
+      <news:title>ಹೊಸ ಹಂಪಾಪುರ ಗ್ರಾಮದಲ್ಲಿ ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kannada-rajyotsava-celebration-812</loc>
+    <lastmod>2025-11-30T15:44:20+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-30T15:44:20+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ತಾಲ್ಲೂಕಿನ ಮಧುವನಹಳ್ಳಿ ಗ್ರಾಮದಲ್ಲಿ ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=youth-sourabh-program-806</loc>
+    <lastmod>2025-11-30T08:25:53+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-30T08:25:53+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದ ವಸಂತ ಕುಮಾರಿ ಕಾಲೇಜಿನಲ್ಲಿ ಯುವ ಸೌರಭ ಕಾರ್ಯಕ್ರಮ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=red-palya-school-kids-803</loc>
+    <lastmod>2025-11-29T08:42:09+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-29T08:42:09+00:00</news:publication_date>
+      <news:title>ಪ್ರತಿಭಾ ಕಾರಂಜಿಯಲ್ಲಿ ಕೆಂಪನಪಾಳ್ಯ ಶಾಲಾ ಮಕ್ಕಳಿಗೆ ಅತಿ ಹೆಚ್ಚು ಬಹುಮಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-karnataka-day-celebration-799</loc>
+    <lastmod>2025-11-28T16:08:36+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-28T16:08:36+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಸತ್ತೇಗಾಲದಲ್ಲಿ ಕನ್ನಡ ರಾಜ್ಯೋತ್ಸವ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=maderanganatha-temple-mr-796</loc>
+    <lastmod>2025-11-28T16:05:03+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-28T16:05:03+00:00</news:publication_date>
+      <news:title>ಮದ್ಯರಂಗನಾಥ ದೇವಾಲಯಕ್ಕೆ ಶಾಸಕ ಎಂ.ಆರ್. ಮಂಜುನಾಥ್ ಭೇಟಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=chamarajanagar-792</loc>
+    <lastmod>2025-11-28T08:08:45+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-28T08:08:45+00:00</news:publication_date>
+      <news:title>ಚಾಮರಾಜನಗರಕ್ಕೆ ಉಪ ಲೋಕಾಯುಕ್ತರ ಭೇಟಿ - ಹಾಸ್ಟೆಲ್ ವ್ಯವಸ್ಥೆ ಕಂಡು ಅಸಮಾಧಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=constitution-day-seminar-788</loc>
+    <lastmod>2025-11-27T13:49:54+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-27T13:49:54+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಸಂವಿಧಾನ ದಿನಾಚರಣೆ ಅಂಗವಾಗಿ ವಿಚಾರ ಸಂಕಿರಣ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollagal-polytechnic-college-785</loc>
+    <lastmod>2025-11-27T08:29:39+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-27T08:29:39+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಸರ್ಕಾರಿ ಪಾಲಿಟೆಕ್ನಿಕ್ ಕಾಲೇಜು ವಿಧ್ಯಾರ್ಥಿ ನಿಲಯ ಕಟ್ಟಡ ಉದ್ಘಾಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegaladalli-san-782</loc>
+    <lastmod>2025-11-27T08:24:20+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-27T08:24:20+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಸಂವಿಧಾನ ಸಮರ್ಪಣ ದಿನಾಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-779</loc>
+    <lastmod>2025-11-27T08:20:16+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-27T08:20:16+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಡಾ.ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಸ್ಮಾರಕ ಸಂಘದ ನಾಮಫಲಕ ಅನಾವರಣ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-colorful-mind-769</loc>
+    <lastmod>2025-11-25T20:10:21+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-25T20:10:21+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ವರ್ಣರಂಜಿತ ಮಾನಸೋತ್ಸವ ನವೆಂಬರ್ 28 ರಿಂದ ಆರಂಭ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=chamarajanagar-arrest-of-bullies-766</loc>
+    <lastmod>2025-11-25T08:05:10+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-25T08:05:10+00:00</news:publication_date>
+      <news:title>ಚಾಮರಾಜನಗರ : ಕಿಡಿಗೇಡಿ ಆರೋಪಿಗಳ ಬಂಧನಕ್ಕೆ ಒತ್ತಾಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-gundal-road-development-762</loc>
+    <lastmod>2025-11-25T08:00:54+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-25T08:00:54+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಗುಂಡಾಲ್ ರಸ್ತೆ ಅಭಿವೃದ್ದಿಗಾಗಿ ರೈತ ಸಂಘ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollagala-madha-759</loc>
+    <lastmod>2025-11-25T07:57:47+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-25T07:57:47+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಮಧುವನಹಳ್ಳಿ ಭೈಪಾಸ್ ಸರ್ಕಲ್ ಗೆ ಭಗೀರಥ ಹೆಸರು ನಾಮಕರಣ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-wild-boar-attack-752</loc>
+    <lastmod>2025-11-24T08:47:44+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-24T08:47:44+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಕಾಡಾನೆ ದಾಳಿಯಿಂದ ಫಸಲು ನಾಶ ಪರಿಹಾರಕ್ಕೆ ರೈತರ ಒತ್ತಾಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-naganna-nagara-748</loc>
+    <lastmod>2025-11-24T08:44:34+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-24T08:44:34+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ನಾಗಣ್ಣ ನಗರ ಕಂದಾಯ ಗ್ರಾಮ ಮಾಡಲು ಶಾಸಕ ಎಂ.ಆರ್. ಮಂಜುನಾಥ್ ಭರವಸೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=ambedkar-bhavana-toilet-construction-744</loc>
+    <lastmod>2025-11-23T08:14:43+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-23T08:14:43+00:00</news:publication_date>
+      <news:title>ಅಂಬೇಡ್ಕರ್ ಭವನದ ಶೌಚಾಲಯ ನಿರ್ಮಾಣ ಕಾಮಗಾರಿಗೆ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಗುದ್ದಲಿ ಪೂಜೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=scheduled-caste-welfare-committee-741</loc>
+    <lastmod>2025-11-23T08:10:10+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-23T08:10:10+00:00</news:publication_date>
+      <news:title>ಅನುಸೂಚಿತ ಜಾತಿ ಮತ್ತು ಪಂಗಡ ಕಲ್ಯಾಣ ಸಮಿತಿ ಅಧ್ಯಕ್ಷ ಹಾಗೂ ಶಾಸಕ ಎ.ಆರ್.ಕೃಷ್ಣಮೂರ್ತಿ ಅವರಿಗೆ ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಸನ್ಮಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollagal-basteepura-jainabasadi-738</loc>
+    <lastmod>2025-11-23T08:06:14+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-23T08:06:14+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದ ಬಸ್ತೀಪುರ  ಶನೇಶ್ವರ ದೇವಸ್ಥಾನಕ್ಕೆ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಭೇಟಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=inauguration-of-ambedkar-bhavan-decided-by-bhimanagar-mla-a-r-krishnamurti-stands-firm-734</loc>
+    <lastmod>2025-11-17T15:14:55+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-17T15:14:55+00:00</news:publication_date>
+      <news:title>ಅಂಬೇಡ್ಕರ್ ಭವನ ಉದ್ಘಾಟನೆ - ಭೀಮನಗರದವರ ನಿರ್ಧಾರಕ್ಕೆ ಬದ್ದ - ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ದೃಡ ನಿಲುವು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=mumul-730</loc>
+    <lastmod>2025-11-17T14:27:27+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-17T14:27:27+00:00</news:publication_date>
+      <news:title>ಮುಳ್ಳೂರು ರಸ್ತೆ ಅಭಿವೃದ್ಧಿಗೆ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಗುದ್ದಲಿ ಪೂಜೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=bhimnagar-news-726</loc>
+    <lastmod>2025-11-16T11:54:45+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-16T11:54:45+00:00</news:publication_date>
+      <news:title>ಭೀಮನಗರದ ದೊಡ್ಡ ಯಜಮಾನರು ಮತ್ತು ಅಂಬೇಡ್ಕರ್ ಸಂಘದ ಅಧ್ಯಕ್ಷರ ಪತ್ರಿಕಾ ಹೇಳಿಕೆಗೆ ಮನ್ನಣೆ ನೀಡದ ಮುಖಂಡರು : ಅಂಬೇಡ್ಕರ್ ಭವನ ಉದ್ಘಾಟನೆ ಮುಂದೂಡಿಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kokola-2-716</loc>
+    <lastmod>2025-11-14T18:10:48+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-14T18:10:48+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಪೋಷಕರ ಶಿಕ್ಷಕರ ಮಹಾಸಭೆ ಕಾರ್ಯಕ್ರಮ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollengala-ambedkar-bhavan-711</loc>
+    <lastmod>2025-11-14T09:51:37+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-14T09:51:37+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಅಂಬೇಡ್ಕರ್ ಭವನ ಕಾಮಗಾರಿಗೆ ತಾತ್ಕಾಲಿಕ ತಡೆ : ಬೀಗ ಜಡಿದ ಕೆ.ಆರ್. ಐ.ಡಿ.ಎಲ್. ಅಧಿಕಾರಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollengala-manteswamy-707</loc>
+    <lastmod>2025-11-12T15:10:49+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-12T15:10:49+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಮಂಟೇಸ್ವಾಮಿ ಪ್ರಾಧಿಕಾರ ರಚನೆಗೆ ಸಾಹಿತ್ಯ ಮಿತ್ರಕೂಟದಿಂದ ಮನವಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=development-projects-702</loc>
+    <lastmod>2025-11-10T19:22:28+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-11-10T19:22:28+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಅಭಿವೃದ್ಧಿ ಕಾಮಗಾರಿಗಳಿಗೆ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಗುದ್ದಲಿ ಪೂಜೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=buddha-ambedkar-bh-697</loc>
+    <lastmod>2025-10-28T13:52:41+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-28T13:52:41+00:00</news:publication_date>
+      <news:title>ಬುದ್ದ ಅಂಬೇಡ್ಕರ್ ಭಾವಚಿತ್ರ ವಿರೂಪಗೊಳಿಸಿದವರಿಗೆ ಉಗ್ರ ಶಿಕ್ಷೆ ನೀಡಲು ಒತ್ತಾಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=caste-survey-691</loc>
+    <lastmod>2025-10-28T13:41:58+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-28T13:41:58+00:00</news:publication_date>
+      <news:title>ಜಾತಿ ಸಮೀಕ್ಷೆ ಹೆಸರಿನಲ್ಲಿ ಸಮುದಾಯಗಳ ವಿಭಜನೆ : ಜಗದೀಶ್ ಶೆಟ್ಟರ್ ಆರೋಪ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=money-refund-delay-kol-legal-682</loc>
+    <lastmod>2025-10-27T15:49:15+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-27T15:49:15+00:00</news:publication_date>
+      <news:title>ಹಣ ಮರುಪಾವತಿ ವಿಳಂಬ - ಕೊಳ್ಳೇಗಾಲ ಕಸಬಾ ಕೃಷಿ ಪತ್ತಿನ ಬ್ಯಾಂಕ್ ಗೆ ಬೀಗ ಜಡಿದ ಜನರು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=dalit-farmer-struggle-existence-630</loc>
+    <lastmod>2025-10-14T14:47:21+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-14T14:47:21+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ದಲಿತ ಹೋರಾಟ ರೈತ ಸಂಘ ಅಸ್ತಿತ್ವಕ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-4-626</loc>
+    <lastmod>2025-10-13T15:49:06+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-13T15:49:06+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಕುಲದ ಒಪ್ಪಿಗೆ ಇಲ್ಲದೆ ನಡೆಸಲು ಉದ್ದೇಶಿಸಿದ್ದ ಕತ್ತಿಹಬ್ಬ ಮುಂದೂಡಿಕೆ - ದೇವಾಂಗ ಯಜಮಾನ ಎ.ಎನ್.ನಾಗರಾಜಯ್ಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanur-road-622</loc>
+    <lastmod>2025-10-12T17:55:45+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-12T17:55:45+00:00</news:publication_date>
+      <news:title>ಹನೂರಿನಲ್ಲಿ ರಸ್ತೆ ಹಾಗೂ ಕಿರು ಸೇತುವೆ ನಿರ್ಮಾಣಕ್ಕೆ ಸ್ಥಳ ಪರಿಶೀಲನೆ ನಡೆಸಿದ ಶಾಸಕ ಎಂ.ಆರ್. ಮಂಜುನಾಥ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=sasanthe-618</loc>
+    <lastmod>2025-10-12T17:38:34+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-12T17:38:34+00:00</news:publication_date>
+      <news:title>ಸತ್ತೇಗಾಲದಲ್ಲಿ ಸಿಸಿ ರಸ್ತೆ ಕಾಮಗಾರಿಗೆ ಶಾಸಕ ಎಂ.ಆರ್. ಮಂಜುನಾಥ್ ಗುದ್ದಲಿ ಪೂಜೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=valmiki-jayanti-parade-614</loc>
+    <lastmod>2025-10-07T13:56:49+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-07T13:56:49+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ವಾಲ್ಮೀಕಿ ಜಯಂತಿ ಅದ್ದೂರಿ ಮೆರವಣಿಗೆಗೆ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಚಾಲನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=krishnamurthy-minister-qualification-609</loc>
+    <lastmod>2025-10-06T18:34:27+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-06T18:34:27+00:00</news:publication_date>
+      <news:title>ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಅವರಿಗೆ ಸಚಿವರಾಗುವ ಅರ್ಹತೆ ಮತ್ತು ಸಾಮರ್ಥ್ಯ ಇದೆ - ಸಂಸದ ಸುನೀಲ್ ಬೋಸ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=huhuligala-596</loc>
+    <lastmod>2025-10-03T19:10:02+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-10-03T19:10:02+00:00</news:publication_date>
+      <news:title>ಹುಲಿಗಳ ಸಾವಿನ ಸಮಗ್ರ ತನಿಖೆಗೆ ಶಾಸಕ ಎಂ.ಆರ್. ಮಂಜುನಾಥ್ ಒತ್ತಾಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-am-588</loc>
+    <lastmod>2025-09-30T12:27:48+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-30T12:27:48+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ದಿಂದ ಅಂಬೇಡ್ಕರ್ ಧೀಕ್ಷಾ ಭುಮಿಗೆ ಹೊರಟ ವಾಹನಗಳಿಗೆ ಶಾಸಕ ಎ.ಆರ್.ಕೃಷ್ಣಮೂರ್ತಿ ಹಸಿರು ನಿಶಾನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=education-and-society-582</loc>
+    <lastmod>2025-09-19T19:01:57+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-19T19:01:57+00:00</news:publication_date>
+      <news:title>ಶಿಕ್ಷಣವೇ ಸಮಾಜದ ಬಹುಮುಖ್ಯ ಸುಧಾರಣೆ : ಮುರುಡೇಶ್ವರ ಸ್ವಾಮಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=ajjeepura-grama-panchayathi-protest-578</loc>
+    <lastmod>2025-09-19T18:52:45+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-19T18:52:45+00:00</news:publication_date>
+      <news:title>ಅಜ್ಜೀಪುರ ಗ್ರಾಮ ಪಂಚಾಯತಿ ಕಚೇರಿ ಮುಂದೆ ಮುಳ್ಳು ಹಾಕಿ ಆಕ್ರೋಶ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollengala-taluk-573</loc>
+    <lastmod>2025-09-18T12:43:37+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-18T12:43:37+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ತಾಲ್ಲೂಕು ಸಮಗ್ರ ಗ್ರಾಮೀಣಾಭಿವೃದ್ಧಿ ವಿವಿದೊದ್ದೇಶ ಸಂಘದ ವಾರ್ಷಿಕ ಸಭೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-sesk-office-566</loc>
+    <lastmod>2025-09-16T22:17:34+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-16T22:17:34+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಸೆಸ್ಕ್ ಕಚೇರಿಯಲ್ಲಿ ಜನಸಂಪರ್ಕ ಸಭೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=childhood-plays-rashmi-k-vishwanath-561</loc>
+    <lastmod>2025-09-15T19:08:25+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-15T19:08:25+00:00</news:publication_date>
+      <news:title>ಬಾಲ್ಯದ ಆಟ...ಆ ಹುಡುಗಾಟ..ಲೇಖಕಿ ರಶ್ಮಿ ಕೆ. ವಿಶ್ವನಾಥ್ ಅವರ ಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-3-557</loc>
+    <lastmod>2025-09-15T19:01:05+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-15T19:01:05+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಕರ್ನಾಟಕ ರಕ್ಷಣಾ ವೇದಿಕೆ ಸ್ವಾಭಿಮಾನಿ ಘಟಕ ಉದ್ಘಾಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=unusual-disease-in-animals-552</loc>
+    <lastmod>2025-09-12T14:49:50+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-12T14:49:50+00:00</news:publication_date>
+      <news:title>ಹನೂರಿನಲ್ಲಿ ವಿಚಿತ್ರ ರೋಗದಿಂದ ಜಾನುವಾರುಗಳ ಸಾವು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=forest-department-kerthicharka-dcf-547</loc>
+    <lastmod>2025-09-12T14:16:31+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-12T14:16:31+00:00</news:publication_date>
+      <news:title>ಅರಣ್ಯ ಇಲಾಖೆಯಿಂದ ಕೀರ್ತಿಚರ್ಕ ಡಿಸಿಎಫ್‌ ದಿ.ಶ್ರೀನಿವಾಸ್ ಅವರಿಗೆ ಗೌರವ ಸಮರ್ಪಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=ganesh-visarjane-procession-542</loc>
+    <lastmod>2025-09-11T21:43:09+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-11T21:43:09+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಅದ್ದೂರಿ ಮೆರವಣಿಗೆಯಲ್ಲಿ ಗಣೇಶ ವಿಸರ್ಜನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=abkari-drug-arrest-536</loc>
+    <lastmod>2025-09-11T21:29:00+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-11T21:29:00+00:00</news:publication_date>
+      <news:title>ಅಬ್ಕಾರಿ ದಳದಿಂದ ಒಣಗಾಂಜ ಜಪ್ತಿ ಓರ್ವನ ಬಂಧನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=tnarasipura-false-accusation-531</loc>
+    <lastmod>2025-09-11T15:54:37+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-11T15:54:37+00:00</news:publication_date>
+      <news:title>ಟಿ.ನರಸೀಪುರ : ಪೋಲಿಸ್ ಅಧಿಕಾರಿಗಳ ಮೇಲೆ ಸುಳ್ಳು ಆರೋಪಕ್ಕೆ ದಲಿತ ಮುಖಂಡರು ಖಂಡನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-soft-skills-525</loc>
+    <lastmod>2025-09-09T15:00:34+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-09T15:00:34+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಶ್ರೀ ಮಹದೇಶ್ವರ ಸರ್ಕಾರಿ ಪ್ರಥಮ ದರ್ಜೆ ಕಾಲೇಜಿನಲ್ಲಿ ಮೃದು ಕೌಶಲ್ಯ ಮತ್ರು ವ್ಯಕ್ತಿತ್ವ ವಿಕಸನ ಕಾರ್ಯಕ್ರಮ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=lekkacharaveila-520</loc>
+    <lastmod>2025-09-07T19:07:01+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-07T19:07:01+00:00</news:publication_date>
+      <news:title>ಲೆಕ್ಕಾಚಾರವೇ ಇಲ್ಲಿ....ಯುವ ಸಾಹಿತಿ ಕೆ.ಅನುರಾಧ ಸಿಂಗನಲ್ಲೂರು ಅವರ ಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=over-515</loc>
+    <lastmod>2025-09-07T19:00:58+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-07T19:00:58+00:00</news:publication_date>
+      <news:title>ಓವರ್ ಟೂರಿಸಂ....ಖ್ಯಾತ ಬರಹಗಾರ್ತಿ ರಶ್ಮಿ ಕೆ ವಿಶ್ವನಾಥ್ ಅವರ ಕಿರುಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-health-checkup-505</loc>
+    <lastmod>2025-09-07T16:41:55+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-07T16:41:55+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಗಾಯಾಳು ಭೀಮನಗರ ದೊಡ್ಡ ಯಜಮಾನರನ್ನು ಭೇಟಿಯಾಗಿ ಆರೋಗ್ಯ ವಿಚಾರಿಸಿ ದೊಡ್ಡತನ ಮೆರೆದ ಮಾಜಿ ಸಚಿವ ಎನ್.ಮಹೇಶ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kokola-496</loc>
+    <lastmod>2025-09-07T13:58:24+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-07T13:58:24+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಡಿ.ಕೆ.ಶಿವಕುಮಾರ್ ಹೇಳಿಕೆ ಖಂಡಿಸಿ ರೈತ ಸಂಘ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-2-491</loc>
+    <lastmod>2025-09-07T08:24:40+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-07T08:24:40+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಚಿಕ್ಕಲ್ಲೂರು ಪ್ರಾಧಿಕಾರ ರಚನೆ ವಿರೋಧಿಸಿ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=we-and-our-teacher-486</loc>
+    <lastmod>2025-09-06T21:31:27+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-06T21:31:27+00:00</news:publication_date>
+      <news:title>ನಾವು ಮತ್ತು ನಮ್ಮ ಟೀಚರ್ - ಯುವ ಸಾಹಿತಿ ರಶ್ಮಿ ಕೆ. ವಿಶ್ವನಾಥ್ ಅವರ ಅರ್ಥಪೂರ್ಣ ಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollagal-gp-mallappapuran-jay-481</loc>
+    <lastmod>2025-09-06T20:07:01+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-06T20:07:01+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಪಟ್ಟಣದ ಜಿ.ಪಿ.ಮಲ್ಲಪ್ಪಪುರಂ ಬಡಾವಣೆಯಲ್ಲಿ ‌ರಸ್ತೆಗಾಗಿ ಕಟ್ಟಡಗಳ ತೆರವು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollgala-christian-scholarship-program-468</loc>
+    <lastmod>2025-09-05T20:24:26+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-05T20:24:26+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಕ್ರಿಶ್ಚಿಯನ್ ಸಮುದಾಯದ ವಿಧ್ಯಾರ್ಥಿಗಳಿಗೆ ಪ್ರತಿಭಾ ಪುರಸ್ಕಾರ ಕಾರ್ಯಕ್ರಮ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=indina-459</loc>
+    <lastmod>2025-09-05T20:05:24+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-05T20:05:24+00:00</news:publication_date>
+      <news:title>ಇಂದಿನ ಶಿಕ್ಷಣ ವ್ಯವಸ್ಥೆ - ಖ್ಯಾತ ಲೇಖಕಿ ರಶ್ಮಿ ಕೆ. ವಿಶ್ವನಾಥ್ ಅವರ ಅರ್ಥಪೂರ್ಣ ಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-forest-crew-454</loc>
+    <lastmod>2025-09-04T20:28:55+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-04T20:28:55+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಅರಣ್ಯ ಸಂಚಾರಿ ದಳದಿಂದ ವನ್ಯಜೀವಿ ಜಾಗೃತಿ ಕಾರ್ಯಕ್ರಮ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-448</loc>
+    <lastmod>2025-09-04T08:15:42+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-04T08:15:42+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ; ಚಿಕ್ಕಲ್ಲೂರು ಗ್ರಾಮದಲ್ಲಿ ರೈತ ಸಂಘದ ಘಟಕ ಉದ್ಘಾಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=guru-hallappa-famous-444</loc>
+    <lastmod>2025-09-03T22:06:44+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-03T22:06:44+00:00</news:publication_date>
+      <news:title>ಗುರುವಾಗಿದ್ದ ಹಾಲಪ್ಪ‌ ಸರ್..ಖ್ಯಾತ ಬರಹಗಾರ್ತಿ ರಶ್ಮಿ ಕೆ.ವಿಶ್ವನಾಥ್ ಅವರ ಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-jakkalli-437</loc>
+    <lastmod>2025-09-03T18:52:38+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-03T18:52:38+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಜಕ್ಕಳ್ಳಿ ಗ್ರಾಮದಿಂದ ಗೃಹಿಣಿ ನಾಪತ್ತೆ,‌ಠಾಣೆಗೆ ದೂರು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-dore-belaku-charity-trust-432</loc>
+    <lastmod>2025-09-03T15:34:14+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-03T15:34:14+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ದೊರೆ ಬೆಳಕು ಚಾರಿಟಬಲ್ ಟ್ರಸ್ಟ್ ವತಿಯಿಂದ ಸಂಸದ ಸುನೀಲ್ ಬೋಸ್ ಹುಟ್ಟು ಹಬ್ಬದ ಅಂಗವಾಗಿ ಪುಸ್ತಕ ವಿತರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-kree-427</loc>
+    <lastmod>2025-09-03T08:36:36+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-03T08:36:36+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಕ್ರೀಡಾಕೂಟಕ್ಕೆ‌ ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ ಚಾಲನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kol-421</loc>
+    <lastmod>2025-09-02T18:40:15+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-02T18:40:15+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ಅರಸು ಕಾಲದಲ್ಲಿ ಜನಪರ ಯೋಜನೆಗಳು ಜಾರಿ - ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-adduguri-407</loc>
+    <lastmod>2025-09-01T19:31:12+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-01T19:31:12+00:00</news:publication_date>
+      <news:title>ಹನೂರು : ಅದ್ದೂರಿ ಮೆರವಣಿಗೆಯೊಂದಿಗೆ ಗುಂಡಾಲ್ ಜಲಾಶಯದಲ್ಲಿ ಗಣೇಶನ ವಿಸರ್ಜನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=honey-400</loc>
+    <lastmod>2025-09-01T17:34:09+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-01T17:34:09+00:00</news:publication_date>
+      <news:title>ಹನೂರು ಕ್ಷೇತ್ರ : ನೀರಾವರಿ ಯೋಜನೆಗಳ ಅಭಿವೃದ್ಧಿ ಚಿಂತಕ ಶಾಸಕ ಎಂ.ಆರ್. ಮಂಜುನಾಥ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=this-land-is-ours-389</loc>
+    <lastmod>2025-09-01T10:39:22+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-09-01T10:39:22+00:00</news:publication_date>
+      <news:title>ಈ ಭೂಮಿ ನಮ್ನದು...ಲೇಖಕಿ...ಕವಿಯಿತ್ರಿ.. .ರಶ್ಮಿ ವಿಶ್ವನಾಥ್ ಅವರ ಲೇಖನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=sunil-bose-birthday-380</loc>
+    <lastmod>2025-08-31T21:59:33+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-31T21:59:33+00:00</news:publication_date>
+      <news:title>ಡಾ.ಗುರುಮೂರ್ತಿ ನೇತೃತ್ವದಲ್ಲಿ ಕೊಳ್ಳೇಗಾಲದಲ್ಲಿ ಸಂಸದ ಸುನೀಲ್ ಬೋಸ್ ಹುಟ್ಟು ಹಬ್ಬ ಆಚರಣೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hahanoo-363</loc>
+    <lastmod>2025-08-30T09:10:44+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-30T09:10:44+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಗಣೇಶನ ದರ್ಶನ ಪಡೆದು  ಶುಭ ಕೋರಿದ ಶಾಸಕ ಎಂ.ಆರ್.ಮಂಜುನಾಥ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollgala-police-parade-355</loc>
+    <lastmod>2025-08-28T20:32:37+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-28T20:32:37+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಪಟ್ಟಣದಲ್ಲಿ ಎಸ್ಪಿ ನೇತೃತ್ವದಲ್ಲಿ ಪೋಲಿಸ್ ಪಂಥ ಸಂಚಲನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollagala-taluku-349</loc>
+    <lastmod>2025-08-27T18:07:14+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-27T18:07:14+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ : ತಾಲೂಕು ಕ್ರೈಸ್ತ ಸಂಘಗಳ ಒಕ್ಕೂಟದ ಅಧ್ಯಕ್ಷರಾಗಿ ಅಂತೋಣಿ ದಿನೇಶ್ ಎರಡನೇ ಅವದಿಗೆ ಪುನಾರಾಯ್ಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-road-expansion-343</loc>
+    <lastmod>2025-08-26T21:54:26+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-26T21:54:26+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ರಸ್ತೆ ಅಗಲೀಕರಣಕ್ಕೆ ಪ್ರಾಮಾಣಿಕ ಪ್ರಯತ್ನ - ಶಾಸಕ ಎ.ಆರ್. ಕೃಷ್ಣಮೂರ್ತಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-ganesh-334</loc>
+    <lastmod>2025-08-26T17:49:40+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-26T17:49:40+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಕ್ಷೇತ್ರದ ವಿವಿದೆಡೆ ಗಣೇಶ ಪ್ರತಿಷ್ಠಾಪನೆ : ಶಾಸಕ ಮಂಜುನಾಥ್ ಶುಭ ಹಾರೈಕೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-highway-329</loc>
+    <lastmod>2025-08-26T15:36:29+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-26T15:36:29+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಹೆದ್ದಾರಿ ಟೋಲ್ ಸಂಗ್ರಹ ಮಾಡದಂತೆ ರೈತ ಸಂಘದ ಒತ್ತಾಯ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-deceased-line-man-322</loc>
+    <lastmod>2025-08-26T13:29:44+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-26T13:29:44+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಮೃತ ಲೈನ್ ಮ್ಯಾನ್ ರಾಹುಲ್ ಮನೆಗೆ ಶಾಸಕ ಮಂಜುನಾಥ್ ಬೇಟಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-316</loc>
+    <lastmod>2025-08-25T20:28:05+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-25T20:28:05+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ರಾಮಾಪುರದಲ್ಲಿ ಯಶಸ್ವಿಯಾಗಿ ನಡೆದ ಮಾಸಿಕ ಸಂತೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-pg-palya-health-centers-312</loc>
+    <lastmod>2025-08-25T17:50:56+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-25T17:50:56+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಪಿಜಿ ಪಾಳ್ಯ ಪ್ರಾಥಮಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರದ ವೈದ್ಯರಾಗಿ ಡಾ: ಶುಭಾಷ್</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollayagala-congress-308</loc>
+    <lastmod>2025-08-25T15:44:22+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-25T15:44:22+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ- ಬೃಹತ್ ಸಂಖ್ಯೆಯಲ್ಲಿ ವಿವಿಧ ಪಕ್ಷ ತೊರೆದು ಮಾಜಿ ಸಚಿವ ಎನ್.ಮಹೇಶ್ ನೇತೃತ್ವದಲ್ಲಿ ಬಿಜೆಪಿ ಸೇರ್ಪಡೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegal-gowri-ganesh-festival-302</loc>
+    <lastmod>2025-08-25T13:47:53+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-25T13:47:53+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ- ಗೌರಿ ಗಣೇಶ ಹಬ್ಬದ ಸಮಯದಲ್ಲಿ ಅಕ್ರಮ ಮದ್ಯಮಾರಾಟ ಕಂಡು ಬಂದಲ್ಲಿ ಕಟ್ಟುನಿಟ್ಟಿನ ಕ್ರಮ - ಸಿ.ಎಂ.ದಯಾನಂದ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanuru-pg-palya-294</loc>
+    <lastmod>2025-08-25T12:43:45+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-25T12:43:45+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಪಿಜಿ ಪಾಳ್ಯ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ಹುಲಿ ಹೆಜ್ಜೆ ಗುರುತು ಪತ್ತೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanur-heartwarming-tribute-to-martalli-dr-t-raju-282</loc>
+    <lastmod>2025-08-25T11:10:57+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-25T11:10:57+00:00</news:publication_date>
+      <news:title>ಹನೂರು - ಮಾರ್ಟಳ್ಳಿ ಡಾಕ್ಟರ್ ಟಿ.ರಾಜು ಅವರಿಗೆ ಹೃದಯಸ್ಪರ್ಶಿ ಸನ್ಮಾನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=shabbir-pasha-appointed-as-chamaraj-nagar-district-president-of-karnataka-defense-forum-swabhimani-bana-235</loc>
+    <lastmod>2025-08-24T17:13:28+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-24T17:13:28+00:00</news:publication_date>
+      <news:title>ಕರ್ನಾಟಕ ರಕ್ಷಣಾ ವೇದಿಕೆ ಸ್ವಾಭಿಮಾನಿ ಬಣದ ಚಾಮರಾಜ ನಗರ ಜಿಲ್ಲಾಧ್ಯಕ್ಷರಾಗಿ ಶಬ್ಬೀರ್ ಪಾಷ ನೇಮಕ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=bypass-bridge-collapse-near-kollegala-225</loc>
+    <lastmod>2025-08-24T17:01:17+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-24T17:01:17+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ ಬಳಿ ಬೈಪಾಸ್ ಸೇತುವೆ ಕುಸಿತ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=union-minister-visits-yellow-leaf-disease-groundnut-affected-areas-87</loc>
+    <lastmod>2025-08-24T07:58:12+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-24T07:58:12+00:00</news:publication_date>
+      <news:title>ಹಳದಿ ಎಲೆ ರೋಗ-ಅಡಿಕೆ ಪೀಡಿತ ಪ್ರದೇಶಗಳಿಗೆ ಕೇಂದ್ರ ಸಚಿವರು ಭೇಟಿ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanur-background-of-gauri-ganesha-festival-ek-gavakshi-center-starts-hanur-background-of-gauri-ganesha-festival-ek-gavakshi-center-starts-79</loc>
+    <lastmod>2025-08-23T22:49:14+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-23T22:49:14+00:00</news:publication_date>
+      <news:title>ಹನೂರು: ಗೌರಿ ಗಣೇಶ ಹಬ್ಬದ ಹಿನ್ನೆಲೆ.. ಏಕ ಗವಾಕ್ಷಿ ಕೇಂದ್ರ ಆರಂಭಹನೂರು: ಗೌರಿ ಗಣೇಶ ಹಬ್ಬದ ಹಿನ್ನೆಲೆ.. ಏಕ ಗವಾಕ್ಷಿ ಕೇಂದ್ರ ಆರಂಭ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=hanur-peddanapally-school-children-attended-school-with-the-promise-of-district-collector-shilpanag-75</loc>
+    <lastmod>2025-08-23T22:46:42+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-23T22:46:42+00:00</news:publication_date>
+      <news:title>ಹನೂರು: ಜಿಲ್ಲಾಧಿಕಾರಿ ಶಿಲ್ಪನಾಗ್ ಭರವಸೆಯಿಂದ ಶಾಲೆಗೆ ಹಾಜರಾದ ಪೆದ್ದನಪಾಳ್ಯ ಶಾಲೆ ಮಕ್ಕಳು</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=nanjundaswamy-62-of-old-hampapur-passed-away-72</loc>
+    <lastmod>2025-08-23T22:44:33+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-23T22:44:33+00:00</news:publication_date>
+      <news:title>ಹಳೇ ಹಂಪಾಪುರದ ನಂಜುಂಡಸ್ವಾಮಿ (62) ನಿಧನ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kolegala-protest-by-farmers-union-demanding-infrastructure-69</loc>
+    <lastmod>2025-08-23T22:29:42+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-23T22:29:42+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಮೂಲಭೂತ ಸೌಕರ್ಯಕ್ಕಾಗಿ ಒತ್ತಾಯಿಸಿ ರೈತಸಂಘದಿಂದ ಪ್ರತಿಭಟನೆ</news:title>
+    </news:news>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://rapower28.com/?page=article&amp;slug=kollegala-duty-by-anganwadi-workers-dressed-in-black-65</loc>
+    <lastmod>2025-08-23T18:46:48+00:00</lastmod>
+    <news:news>
+      <news:publication>
+        <news:name>Ra. Power 28</news:name>
+        <news:language>kn</news:language>
+      </news:publication>
+      <news:publication_date>2025-08-23T18:46:48+00:00</news:publication_date>
+      <news:title>ಕೊಳ್ಳೇಗಾಲ: ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಯರಿಂದ ಕಪ್ಪು ಬಟ್ಟೆ ಧರಿಸಿ ಕರ್ತವ್ಯ</news:title>
     </news:news>
     <priority>0.8</priority>
   </url>
